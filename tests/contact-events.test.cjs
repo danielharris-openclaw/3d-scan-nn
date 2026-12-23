@@ -56,10 +56,10 @@ function page(metrika = 'available') {
 }
 
 const areas = [
-  ['header', '<!-- nav -->', '<!-- hero body -->', ['call']],
+  ['header', '<!-- nav -->', '<!-- hero body -->', ['call', 'telegram', 'whatsapp', 'vk']],
   ['hero', '<!-- hero body -->', '<!-- hero visual:', ['call']],
   ['price', '<section id="price"', '<section id="faq"', ['call']],
-  ['contacts', '<section id="leadform"', '<footer', ['call', 'max', 'telegram', 'email']],
+  ['contacts', '<section id="leadform"', '<footer', ['call', 'telegram', 'whatsapp', 'vk', 'max', 'email']],
   ['footer', '<footer', '</footer>', ['call', 'email']]
 ];
 
@@ -69,7 +69,7 @@ for (const [area, start, end, goals] of areas) {
     const startIndex = html.indexOf(start), endIndex = html.indexOf(end, startIndex);
     assert.ok(startIndex >= 0 && endIndex > startIndex, `Find ${area} in the real page`);
     const contacts = links.filter(link => link.position > startIndex && link.position < endIndex
-      && (/^tel:|^mailto:|^https:\/\/t\.me\//.test(link.href) || /[МM][АA][ХX]/i.test(link.text)));
+      && /^(tel:|mailto:|https:\/\/(t\.me|wa\.me|vk\.me|max\.ru)\/)/.test(link.href));
     assert.equal(contacts.length, goals.length);
     for (const [index, link] of contacts.entries()) {
       calls.length = 0;
@@ -81,6 +81,20 @@ for (const [area, start, end, goals] of areas) {
     }
   });
 }
+
+test('header and contacts link to the same chats and show the email address in contacts', () => {
+  const { links } = page();
+  for (const [goal, href] of Object.entries({
+    telegram: 'https://t.me/frolovr9',
+    whatsapp: 'https://wa.me/79036060054',
+    vk: 'https://vk.me/club244383760'
+  })) {
+    assert.deepEqual(links.filter(link => link.dataset.goal === goal).map(link => link.href), [href, href]);
+  }
+  const email = links.find(link => link.dataset.goal === 'email' && link.position < html.indexOf('<footer'));
+  assert.equal(email.text, 'frolovr9@gmail.com');
+  assert.equal(email.href, 'mailto:' + email.text);
+});
 
 test('all MAX links use the owner-provided profile URL instead of a phone link', () => {
   const { links } = page();

@@ -9,7 +9,7 @@ const formHtml = html.match(/<form id="leadForm"[\s\S]*?<\/form>/)[0];
 const script = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)]
   .map(match => match[1]).find(source => source.includes('function ymGoal'));
 
-function form(values = {}, clientId, captcha) {
+function form(values = {}, clientId, captcha, search = '') {
   const requests = [], goals = [], elements = {};
   const element = (value = '') => ({
     value, checked: false, textContent: '', className: '', disabled: false,
@@ -29,14 +29,15 @@ function form(values = {}, clientId, captcha) {
   f.reset = () => { f.resets++; for (const field of Object.values(f.elements)) field.value = ''; };
   const button = element();
   f.querySelector = selector => selector === '.lf-submit' ? button : null;
+  for (const id of ['lfScan', 'remoteHint', 'onsiteHint', 'videoOptions']) elements[id] = element();
   elements.leadForm = f;
   elements.lfPhone = f.elements['Телефон'];
   elements.lfConsent = Object.assign(element(), { checked: true });
   elements.lfMsg = element();
-  elements.lfQuote = f.elements['Параметры для расчёта'];
-  elements.lfQuotePreview = Object.assign(element(), { hidden: false });
+  elements.lfCall = { scrollIntoView() { this.shown = true; } };
   if (captcha) elements.lfCaptcha = { dataset: { sitekey: 'local-widget' }, hidden: true };
   const context = {
+    URLSearchParams, location: { search }, addEventListener() {},
     document: { getElementById: id => elements[id] || null, querySelectorAll: () => [] },
     localStorage: { getItem: () => '1' }, METRIKA_ID: '110175409',
     ym: (...args) => {
@@ -45,7 +46,7 @@ function form(values = {}, clientId, captcha) {
       if (clientId !== undefined) args[2](clientId);
     },
     FormData: class {
-      constructor(node) { this.fields = Object.fromEntries(Object.entries(node.elements).map(([key, field]) => [key, field.value])); }
+      constructor() { this.fields = {}; }
       set(name, value) { this.fields[name] = value; }
     },
     // This local promise is the only submission destination; no network API is exposed.
@@ -70,17 +71,17 @@ function form(values = {}, clientId, captcha) {
 const flush = () => new Promise(resolve => setImmediate(resolve));
 const accepted = () => ({ ok: true, json: async () => ({ ok: true, next: '/thanks' }) });
 
-test('the form offers text fields and material links without a file-upload control', () => {
+test('the form requires only contact details and consent', () => {
   assert.doesNotMatch(formHtml, /type="file"|name="Файлы"|enctype="multipart\/form-data"/);
-  assert.match(formHtml, /Фото и планы/);
-  for (const goal of ['max', 'telegram', 'email']) assert.match(formHtml, new RegExp(`data-goal="${goal}"`));
+  assert.doesNotMatch(formHtml, /lfAddress|lfQuote|Параметры для расчёта/);
+  assert.deepEqual([...formHtml.matchAll(/<input [^>]*id="([^"]+)"[^>]* required/g)].map(m => m[1]),
+    ['lfName', 'lfPhone', 'lfConsent']);
+  assert.match(formHtml, /Заказать обратный звонок/);
 });
 
 test('a successful text-only submission sends one request and one lead goal', async () => {
-  const fixture = form({ 'Комментарий': 'Тестовый текст', 'Параметры для расчёта': 'Помещения\nПлощадь, м²: 350' });
-  // Native hidden inputs retain a programmatically assigned value on form.reset().
-  const reset = fixture.f.reset;
-  fixture.f.reset = () => { const quote = fixture.elements.lfQuote.value; reset(); fixture.elements.lfQuote.value = quote; };
+  const fixture = form({ 'Комментарий': 'Тестовый текст' }, undefined, undefined, '?service=interior&price=99999');
+  fixture.f.elements['Параметры для расчёта'] = { value: 'stale' };
   fixture.click();
   fixture.submit();
   fixture.click();
@@ -93,12 +94,13 @@ test('a successful text-only submission sends one request and one lead goal', as
   assert.equal(request.options.headers.Accept, 'application/json');
   assert.equal(request.options.body.fields['Файлы'], undefined);
   assert.equal(request.options.body.fields['Комментарий'], 'Тестовый текст');
-  assert.equal(request.options.body.fields['Параметры для расчёта'], 'Помещения\nПлощадь, м²: 350');
+  assert.deepEqual(Object.keys(request.options.body.fields).sort(), ['name','Телефон','Услуга','Тип объекта','Желаемый результат','Комментарий','_gotcha'].sort());
+  assert.equal(request.options.body.fields['Тип объекта'], 'Помещение / квартира');
+  assert.equal(request.options.body.fields['Услуга'], 'Лазерное сканирование');
+  assert.equal(request.options.body.fields['Желаемый результат'], 'Лазерное сканирование');
   request.resolve(accepted());
   await flush();
   assert.equal(fixture.f.resets, 1);
-  assert.equal(fixture.elements.lfQuote.value, '');
-  assert.equal(fixture.elements.lfQuotePreview.hidden, true);
   assert.match(fixture.elements.lfMsg.textContent, /Заявка отправлена/);
   assert.equal(fixture.button.disabled, false);
   assert.deepEqual(fixture.goals, [['110175409', 'reachGoal', 'lead']]);
@@ -131,6 +133,8 @@ for (const failure of ['http', 'network']) {
     else fixture.requests[0].reject(new Error('Simulated network failure'));
     await flush();
     assert.equal(fixture.elements.lfMsg.className, 'lf-msg err');
+    assert.equal(fixture.button.textContent, 'Повторить отправку');
+    assert.equal(fixture.elements.lfCall.shown, true);
     assert.equal(fixture.f.elements['Комментарий'].value, 'Сохранить при ошибке');
     assert.equal(fixture.f.resets, 0);
     assert.equal(fixture.button.disabled, false);
@@ -204,4 +208,43 @@ test('configured widget requires a response and refreshes it after a rejected re
   await flush();
   assert.equal(fixture.f.resets, 1);
   assert.deepEqual(fixture.goals, [['110175409', 'reachGoal', 'lead']]);
+});
+
+for (const [service, value, goal] of [
+  ['video','Видео из своего облака','video_lead'],
+  ['flyover','Видеооблёт объекта','video_scan_lead']
+]) {
+  test(service + ': only the selected service reaches the notification and its goal', async () => {
+    const { elements, f, requests, goals, submit } = form({}, undefined, undefined, '?service=' + service);
+    assert.equal(elements.lfScan.hidden, true);
+    assert.equal(elements.remoteHint.hidden, service !== 'video');
+    assert.equal(elements.onsiteHint.hidden, service !== 'flyover');
+    assert.equal(elements.videoOptions.hidden, false);
+    f.elements['Параметры для расчёта'] = { value: 'stale' };
+    const pending = submit();
+    const fields = requests[0].options.body.fields;
+    assert.equal(fields['Желаемый результат'], value);
+    assert.equal(fields['Услуга'], service === 'video'
+      ? '3D-ролик из готового облака заказчика' : 'Обмеры с выездом + 3D-ролик');
+    for (const name of ['Адрес/площадь', 'Тип объекта', 'Параметры для расчёта']) assert.ok(!(name in fields));
+    assert.equal(goals.length, 0);
+    requests[0].resolve(accepted());
+    await pending;
+    assert.deepEqual(goals, ['lead', goal].map(g => ['110175409', 'reachGoal', g]));
+    assert.equal(elements.lfScan.hidden, false);
+  });
+}
+
+test('changing the service preserves contact details and the original object type', () => {
+  const { f, elements } = form({'Комментарий':'Тест'}, undefined, undefined, '?service=facade');
+  const result = f.elements['Желаемый результат'];
+  for (const value of ['Видео из своего облака', 'Видеооблёт объекта', 'DWG / PDF']) {
+    result.value = value;
+    result.listeners.change();
+    assert.equal(elements.lfScan.hidden, value !== 'DWG / PDF');
+    assert.equal(f.elements['Тип объекта'].value, 'Фасад');
+    assert.equal(f.elements.name.value, 'Локальная проверка');
+    assert.equal(f.elements['Телефон'].value, '+7 (000) 000-00-00');
+    assert.equal(f.elements['Комментарий'].value, 'Тест');
+  }
 });

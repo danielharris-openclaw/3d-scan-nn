@@ -1,0 +1,66 @@
+/* Shared cover, player and caption. The browser keeps its native playback controls. */
+.film{border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px #8fbaff38;background:#06121a;isolation:isolate;}
+.film video{height:auto;}
+.film button{padding:0;}
+.film button img,.film button::before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.film button::before{content:"";z-index:1;background:linear-gradient(0deg,#020d1bc9,transparent 37%);}
+.film button::after{content:"";position:absolute;left:5%;bottom:8%;z-index:1;width:clamp(44px,4.6vw,68px);aspect-ratio:1;border-radius:50%;background:#0b5fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M6 3 22 12 6 21Z'/%3E%3C/svg%3E") 51% 50% / 38% no-repeat;box-shadow:0 0 0 1px #ffffff66,0 6px 25px #04132c66;}
+.film button:hover::after{background-color:#004ad6;box-shadow:0 0 0 6px #ffffff30;}
+.film button:focus-visible{outline:3px solid #ff783c;outline-offset:-4px;z-index:2;}
+.film button:focus-visible img{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);}
+.film button .film-time,.film button:hover .film-time{position:absolute;bottom:8%;right:5%;z-index:1;background:#061222d9;border:1px solid #ffffff42;border-radius:4px;font:500 13px/1.2 'IBM Plex Mono',monospace;letter-spacing:.04em;padding:5px 9px;}
+.film button .film-time::before{display:none;}
+.film-hero{margin:0;min-width:0;}
+.film-hero .film{box-shadow:0 0 0 1px #86aeeb61,0 22px 52px #02091366;}
+.film-hero figcaption,.film-links{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.film-hero figcaption{position:relative;margin-top:18px;font-size:16px;color:#fff;}
+.film-hero small{display:block;color:#aab9d0;margin-top:5px;font-size:13px;}
+.film-hero a,.film-links a{display:inline-flex;align-items:center;justify-content:center;gap:14px;font:700 14px/1.4 'Manrope',sans-serif;color:#fff;background:#0b5fff;padding:12px 18px;min-height:46px;text-decoration:none;border-radius:4px;}
+.film-hero a:hover,.film-links a:hover{background:#004ad6;}
+.film-hero a span{font-size:18px;}
+.film-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 28px;}
+@media(min-width:1024px){
+  .film-grid:has(>.film-card:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .film-grid:has(>.film-card:nth-child(3):last-child) .film-info :is(h2,h3){font-size:22px;}
+}
+.film-card{min-width:0;scroll-margin-top:20px;}
+.film-meta{font:500 12px/1.5 'IBM Plex Mono',monospace;color:#91baff;letter-spacing:.055em;text-transform:uppercase;margin-top:23px;}
+.film-info h2,.film-info h3{font:700 clamp(22px,2vw,29px)/1.22 'Manrope',sans-serif;letter-spacing:-.035em;margin:10px 0;}
+.film-info p{color:#b9c6d8;font-size:15px;line-height:1.65;margin:0;max-width:58ch;}
+.film-links{margin:26px 0 40px;}
+.film-links a+a{background:none;color:#064cca;text-decoration:underline;text-underline-offset:4px;padding-inline:0;}
+#cases .film-meta{color:#0b55de;}
+#cases .film-info p{color:#536072;}
+@media(max-width:760px){
+  .film-grid{grid-template-columns:1fr;gap:34px;}
+  .film-meta{margin-top:16px;font-size:11px;}
+  .film-links{gap:6px;}
+}
+@media(max-width:560px){
+  .film-hero figcaption{font-size:14px;gap:8px;margin-top:12px;}
+  .film-hero small{font-size:12px;margin-top:2px;}
+  .film-hero a{padding:10px 12px;gap:6px;font-size:13px;}
+  .film-links a{width:100%;text-align:center;}
+}
+@media(max-width:364px){
+  .film-hero a{width:100%;}
+}
+.film-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.film-actions a{min-height:44px;font-size:14px;gap:9px;padding:9px 14px;background:#0b5fff1c;border:1px solid #689fff;}
+.film-actions a+a{color:#b6d4ff;padding-inline:0;border:0;background:none;text-decoration:underline;text-underline-offset:4px;}
+.film-actions a+a:hover{color:#fff;background:none;}
+@media(max-width:1100px){
+  .scan-intro .film-hero figcaption{gap:9px;}
+  .scan-intro .film-hero small{display:inline;margin-left:10px;}
+  .film-actions{width:100%;gap:10px 18px;}
+}
+@media(max-width:560px){
+  .film-actions{gap:4px 12px;justify-content:space-between;}
+  .film-actions a{width:auto;font-size:13px;gap:5px;padding:9px 10px;}
+  .scan-intro .film-hero figcaption{margin-top:11px;gap:7px;}
+}
+@media(max-width:360px){
+  .film-actions{column-gap:6px;}
+  .film-actions a{font-size:12px;padding-inline:7px;}
+  .film-actions a span{display:none;}
+}

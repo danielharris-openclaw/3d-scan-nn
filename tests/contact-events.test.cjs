@@ -57,9 +57,9 @@ function page(metrika = 'available') {
 
 const areas = [
   ['header', '<!-- nav -->', '<!-- hero body -->', ['call']],
-  ['hero', '<!-- hero body -->', '<!-- hero visual:', ['telegram', 'max', 'call']],
-  ['contacts', '<section id="leadform"', '<form id="leadForm"', ['telegram', 'max', 'call']],
-  ['form', '<form id="leadForm"', '</form>', ['max', 'telegram', 'email']],
+  ['hero', '<!-- hero body -->', '<!-- hero visual:', ['call']],
+  ['price', '<section id="price"', '<section id="faq"', ['call']],
+  ['contacts', '<section id="leadform"', '<footer', ['call', 'max', 'telegram', 'email']],
   ['footer', '<footer', '</footer>', ['call', 'email']]
 ];
 
@@ -85,7 +85,7 @@ for (const [area, start, end, goals] of areas) {
 test('all MAX links use the owner-provided profile URL instead of a phone link', () => {
   const { links } = page();
   const maxLinks = links.filter(link => /[МM][АA][ХX]/i.test(link.text));
-  assert.equal(maxLinks.length, 3);
+  assert.equal(maxLinks.length, 1);
   for (const link of maxLinks) {
     assert.equal(link.href, maxUrl);
     assert.equal(link.dataset.goal, 'max');
@@ -102,9 +102,9 @@ test('every form link reports one transition, while other navigation reports non
   }
 });
 
-test('invalid request parameters can prevent the form transition without recording it', () => {
+test('cancelled transitions do not count as form opens', () => {
   const { links, calls } = page();
-  const request = links.find(link => link.text === 'Перейти к заявке на расчёт');
+  const request = links.find(link => link.href === '#leadform');
   assert.ok(request);
   request.click(true);
   assert.deepEqual(calls, []);

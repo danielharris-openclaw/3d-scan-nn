@@ -34,8 +34,8 @@ function page(service, metrika = 'available') {
     METRIKA_ID: counterId,
     document: {
       querySelectorAll(selector) {
-        if (selector === 'a[href="#leadform"], a[href="/#leadform"]') {
-          return links.filter(link => link.href === '#leadform' || link.href === '/#leadform');
+        if (selector === 'a[href$="#leadform"]') {
+          return links.filter(link => link.href.endsWith('#leadform'));
         }
         assert.equal(selector, '[data-goal]');
         return links.filter(link => link.dataset.goal);
@@ -55,6 +55,7 @@ function page(service, metrika = 'available') {
 }
 
 for (const service of ['obmery-pomeshcheniy', 'skanirovanie-fasadov']) {
+  const order = '/?service=' + (service === 'skanirovanie-fasadov' ? 'facade' : 'interior') + '#leadform';
   test(`${service}: each contact click sends only its own goal`, () => {
     const { links, calls, counterId } = page(service);
     const contacts = links.filter(link => /^(tel:|mailto:|https:\/\/(t\.me|(?:www\.)?max\.ru)\/)/.test(link.href));
@@ -73,20 +74,21 @@ for (const service of ['obmery-pomeshcheniy', 'skanirovanie-fasadov']) {
     }
   });
 
-  test(`${service}: every form link reports one transition, while other navigation reports none`, () => {
+  test(`${service}: form and gallery transitions are distinct`, () => {
     const { links, calls, counterId } = page(service);
-    assert.ok(links.some(link => link.href === '/#leadform'));
+    assert.ok(links.some(link => link.href === order));
     for (const link of links.filter(link => link.href.startsWith('/') || link.href.startsWith('#'))) {
       calls.length = 0;
       link.click();
-      assert.deepEqual(calls, link.href === '/#leadform' ? [[counterId, 'reachGoal', 'form_open']] : [], link.href);
+      const goal = { [order]: 'form_open', '/video/': 'video_gallery' }[link.href];
+      assert.deepEqual(calls, goal ? [[counterId, 'reachGoal', goal]] : [], link.href);
     }
   });
 
   for (const metrika of ['missing', 'throws']) {
     test(`${service}: ${metrika} analytics preserves contact navigation`, () => {
       const { links, calls } = page(service, metrika);
-      links.filter(link => link.dataset.goal || link.href === '/#leadform').forEach(link => link.click());
+      links.filter(link => link.dataset.goal || link.href === order).forEach(link => link.click());
       assert.deepEqual(calls, []);
     });
   }

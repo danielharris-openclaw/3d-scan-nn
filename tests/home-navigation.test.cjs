@@ -19,16 +19,10 @@ function page() {
   const link = element({ hash: '#services' });
   const menu = element({ open: true,
     querySelectorAll: () => [link], querySelector: () => summary });
-  const select = element({ id: 'interiorService', value: 'scanColor', selectedIndex: 0,
-    options: [{ text: 'Только сканирование, цвет' }, { text: '3D модель с видимыми инженерными сетями' }],
-    attrs: { 'aria-describedby': 'existing-help' },
-    insertAdjacentElement(position, hint) { this.hint = hint; }
-  });
   vm.runInNewContext(script[1], { document: {
-    getElementById: id => id === 'mobileMenu' ? menu : target,
-    querySelectorAll: () => [select], createElement: () => element()
+    getElementById: id => id === 'mobileMenu' ? menu : target
   }});
-  return { menu, link, target, summary, select };
+  return { menu, link, target, summary };
 }
 
 test('mobile menu closes and focuses the chosen section without cancelling navigation', () => {
@@ -45,15 +39,4 @@ test('Escape returns focus to the menu control', () => {
   menu.listeners.keydown({ key: 'Escape' });
   assert.equal(menu.open, false);
   assert.equal(summary.focused, true);
-});
-
-test('full selected text updates accessibly without changing the selected value', () => {
-  const { select } = page();
-  assert.equal(select.hint.textContent, 'Выбрано: Только сканирование, цвет');
-  assert.equal(select.getAttribute('aria-describedby'), 'existing-help ' + select.hint.id);
-  select.selectedIndex = 1;
-  select.value = 'modelEng';
-  select.listeners.change();
-  assert.equal(select.hint.textContent, 'Выбрано: 3D модель с видимыми инженерными сетями');
-  assert.equal(select.value, 'modelEng');
 });

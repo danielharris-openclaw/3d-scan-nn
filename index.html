@@ -1,29 +1,42 @@
 <!DOCTYPE html>
 <html lang="ru"><head>
 <meta charset="utf-8">
+<script src="/assets/navigation.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Лазерное 3D-сканирование и обмеры в Нижнем Новгороде | Trimble X7</title>
+<title>Лазерное 3D-сканирование и обмеры в Нижнем Новгороде | СканКадр · Trimble X7</title>
 <meta name="description" content="Лазерное 3D-сканирование и точные обмеры зданий, помещений, фасадов, ОКН и резервуаров в Нижнем Новгороде на Trimble X7. Облако точек, DWG/PDF, 3D и BIM/Revit. Работаем в Нижегородской области и других регионах России.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=sk03" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=sk03">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=sk03">
+<link rel="stylesheet" href="/assets/brand/brand.css">
 <meta name="theme-color" content="#0E1219">
 <link rel="canonical" href="https://3d-scan-nn.ru/">
+<meta property="og:site_name" content="СканКадр">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Лазерное 3D-сканирование и обмеры в Нижнем Новгороде | Trimble X7">
+<meta property="og:title" content="Лазерное 3D-сканирование и обмеры в Нижнем Новгороде | СканКадр · Trimble X7">
 <meta property="og:description" content="Лазерное 3D-сканирование и точные обмеры зданий, помещений, фасадов, ОКН и резервуаров в Нижнем Новгороде на Trimble X7. Облако точек, DWG/PDF, 3D и BIM/Revit. Работаем в Нижегородской области и других регионах России.">
 <meta property="og:url" content="https://3d-scan-nn.ru/">
 <meta property="og:image" content="https://3d-scan-nn.ru/assets/img/9e511b4c-218a-4e96-ba11-deed2821b28b.webp">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/video/project.css">
+<link rel="stylesheet" href="/assets/video/films.css">
 <script defer src="/assets/video/project.js"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"3D-Scan NN — лазерное 3D-сканирование и обмеры","image":"https://3d-scan-nn.ru/assets/img/9e511b4c-218a-4e96-ba11-deed2821b28b.webp","@id":"https://3d-scan-nn.ru/","url":"https://3d-scan-nn.ru/","telephone":"+79036060054","email":"frolovr9@gmail.com","priceRange":"от 20000 RUB","address":{"@type":"PostalAddress","addressLocality":"Нижний Новгород","addressRegion":"Нижегородская область","addressCountry":"RU"},"areaServed":"Нижегородская область и другие регионы России","founder":"ИП Фролов Роман Александрович","taxID":"525903804858","description":"Лазерное 3D-сканирование и точные обмеры зданий, помещений, фасадов, ОКН и резервуаров на Trimble X7."}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"СканКадр","logo":"https://3d-scan-nn.ru/assets/brand/sk-mark.png","image":"https://3d-scan-nn.ru/assets/img/9e511b4c-218a-4e96-ba11-deed2821b28b.webp","@id":"https://3d-scan-nn.ru/","url":"https://3d-scan-nn.ru/","telephone":"+79036060054","email":"frolovr9@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Нижний Новгород","addressRegion":"Нижегородская область","addressCountry":"RU"},"areaServed":"Нижегородская область и другие регионы России","founder":"ИП Фролов Роман Александрович","taxID":"525903804858","description":"Лазерное 3D-сканирование и точные обмеры зданий, помещений, фасадов, ОКН и резервуаров на Trimble X7. Создание 3D-роликов по облакам точек."}
 </script>
 <style>
   .lf-row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
-  .lf-field{margin-bottom:14px;}
+  @media(max-width:440px){
+    #leadform .lead-inner{padding:32px 18px !important;}
+    #leadform #lfResult{padding-inline:8px;}
+    #leadForm{margin-top:20px !important;}
+  }
+  .lf-field{margin-bottom:14px;min-width:0;}
+  #lfIntro{font-size:13px;color:#455772;line-height:1.5;margin:8px 0 0;}
+  #lfResult{font-weight:600;}
+  @media(max-width:370px){#leadform #lfResult{font-size:13px !important;}}
+  @media(max-width:560px){#leadForm{padding:20px 16px !important;} .lf-field input,.lf-field select,.lf-field textarea{font-size:16px !important;}}
   .lf-field label{display:block; font-family:'Manrope',sans-serif; font-size:13px; font-weight:600; color:#14181F; margin-bottom:6px;}
   .lf-field input,.lf-field select,.lf-field textarea{width:100%; font-family:'Manrope',sans-serif; font-size:15px; color:#14181F; background:#fff; border:1px solid #D6DCE6; border-radius:6px; padding:12px 14px; outline:none;}
   .lf-field input:focus,.lf-field select:focus,.lf-field textarea:focus{border-color:#0B5FFF;}
@@ -54,7 +67,6 @@
     [style*="padding:22px 40px"]{padding:16px 18px !important; flex-wrap:wrap; gap:12px;}
     .proc-line{display:none !important;}
     .lf-row{grid-template-columns:1fr;}
-    #calc{padding:22px 16px !important;}
     [style*="width:440px"]{width:100% !important;}
     [style*="max-width:480px"]{max-width:100% !important;}
   }
@@ -65,12 +77,14 @@
   }
 </style>
 <style>
-  .site-header{position:relative; z-index:2; max-width:1180px; margin:0 auto; padding:22px 40px; display:flex; align-items:center; justify-content:space-between; gap:20px;}
-  .nav-links{display:flex; align-items:center; gap:22px; font-size:14px; font-weight:500;}
+  .site-header{position:relative; z-index:2; max-width:1180px; margin:0 auto; padding:16px 40px; display:flex; align-items:center; justify-content:space-between; gap:20px;}
+  .nav-links{display:flex; align-items:center; gap:16px; font-size:14px; font-weight:500;}
   .nav-links a,.mobile-menu a{color:#C5CDD8; text-decoration:none;}
   .header-contact{display:flex; align-items:center; gap:14px;}
   .mobile-menu{display:none; position:relative; color:#fff; font-size:14px;}
-  .mobile-menu summary{cursor:pointer; padding:12px; border:1px solid #586678; border-radius:4px; min-height:44px;}
+  .mobile-menu summary{cursor:pointer;padding:12px;border:1px solid #586678;border-radius:4px;min-height:44px;display:flex;align-items:center;gap:9px;list-style:none;}
+  .mobile-menu summary::-webkit-details-marker{display:none;}
+  .mobile-menu summary::before{content:"";width:17px;height:2px;background:currentColor;box-shadow:0 -5px,0 5px;}
   .mobile-menu nav{position:absolute; top:calc(100% + 8px); right:0; min-width:210px; padding:8px; background:#14181F; border:1px solid #586678; border-radius:6px; box-shadow:0 16px 36px #0006;}
   .mobile-menu a{display:block; padding:13px 16px; border-radius:3px;}
   .mobile-menu a:hover{background:#253248; color:#fff;}
@@ -78,7 +92,55 @@
   section[tabindex="-1"]:focus-visible{outline:3px solid #5E9BFF; outline-offset:-3px;}
   .hero-actions{display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:24px;}
   .hero-primary{display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:16px 28px; border-radius:3px; color:#fff; background:#FF5A1F; font-weight:700; font-size:15.5px; text-decoration:none; box-shadow:0 10px 28px rgba(255,90,31,.25);}
-  .hero-self-calc{color:#C5CDD8; font-size:14px; text-underline-offset:4px; padding:12px 0;}
+  .scan-intro{position:relative;max-width:1180px;margin:auto;padding:42px 40px 48px;display:grid;grid-template-columns:1fr 1.12fr;gap:20px 44px;align-items:center;color:white;}
+  .scan-intro .film-hero{grid-row:1/3;grid-column:2;}
+  .scan-title h1{font:700 clamp(33px,3.65vw,47px)/1.09 'Space Grotesk','Manrope',sans-serif;letter-spacing:-.035em;text-wrap:balance;margin:18px 0;}
+  .scan-title h1 b{font-weight:inherit;white-space:nowrap;}
+  .scan-title h1 span{display:block;color:#70a7ff;}
+  .scan-title p{color:#bdc8d7;font-size:16px;line-height:1.6;margin:0;}
+  .scan-title a{color:#9ecaff;font-weight:600;text-underline-offset:4px;white-space:nowrap;}
+  .scan-title a:hover{color:#fff;}
+  .nav-links a:hover{color:white;text-decoration:underline;text-underline-offset:4px;}
+  .e57{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px 48px;margin-top:22px;padding:28px 32px;border:1px solid #3e649a;border-radius:6px;background:linear-gradient(105deg,#112139 53%,#113463ad),radial-gradient(#8cbaff66 1px,transparent 1px) 0 0/13px 13px;}
+  .e57 h3{margin:0;color:#fff;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.025em;line-height:1.2;}
+  .e57 p{max-width:690px;margin:12px 0 0;color:#cfddf0;font-size:15px;line-height:1.65;}
+  .e57-actions{display:flex;flex-direction:column;align-items:center;gap:6px;}
+  .e57-actions a{color:#c1dbff;font-size:14px;padding:9px 0;text-underline-offset:4px;}
+  .e57-actions a:first-child{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 18px;border-radius:4px;color:white;background:#0b5fff;text-decoration:none;font-weight:700;}
+  .e57-actions a:first-child:hover{background:#004ad6;}
+  @media(max-width:880px){
+    .e57{grid-template-columns:1fr;gap:18px;padding:22px;}
+    .e57-actions{flex-direction:row;flex-wrap:wrap;gap:10px 22px;}
+  }
+  @media(max-width:560px){
+    .e57 p{font-size:14px;}
+    .e57-actions{flex-direction:column;gap:6px;}
+    .e57-actions a:first-child{width:100%;padding-inline:8px;font-size:13px;gap:7px;}
+  }
+  .video-offer{margin-top:22px;border-radius:6px;display:flex;gap:12px 24px;flex-wrap:wrap;padding:24px;background:#142239;color:white;}
+  .video-offer a{color:#a8c9ff;text-underline-offset:4px;font-weight:600;}
+  #deliverables .video-offer{display:grid;grid-template-columns:1fr 2fr;padding:clamp(22px,3vw,36px);line-height:1.65;}
+  .video-offer h3{margin:0;font-size:24px;line-height:1.2;}
+  .video-offer p{color:#d5dfed;margin:0 0 12px;font-size:15px;}
+  @media(max-width:880px){
+    .scan-intro{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:24px 18px 32px;max-width:660px;}
+    .scan-title h1{margin:12px 0;font-size:clamp(25px,7.5vw,38px) !important;}
+    .scan-title .home-eyebrow{font-size:11px;letter-spacing:.05em;}
+    .scan-title p{font-size:14px;line-height:1.5;}
+    #deliverables .video-offer{grid-template-columns:1fr;}
+  }
+  @media(max-width:560px){
+    .scan-intro{gap:16px;padding-top:16px;}
+    .scan-order .hero-actions{margin-top:10px;}
+    footer .footer-contact{text-align:left;}
+    .header-contact a:first-child{font-size:12px !important;}
+  }
+  .footer-contact{text-align:right;}
+  @media(max-width:1100px){
+    .home-footer .foot-top{display:grid !important;grid-template-columns:1fr 1fr;align-items:start !important;}
+    .home-footer .foot-top .footer-contact{text-align:left;}
+  }
+  @media(max-width:620px){.home-footer .foot-top{grid-template-columns:1fr;}}
   .service-section{background:#0E1219; color:#fff; border-top:1px solid #293344;}
   .home-section-inner{max-width:1180px; margin:0 auto; padding:72px 40px;}
   .home-eyebrow{font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.1em; color:#9CC0FF;}
@@ -106,37 +168,33 @@
   .project-card dd{margin:0; color:#5A6573;}
   .project-link{display:inline-flex; align-items:center; min-height:44px; margin-top:auto; color:#0B5FFF; text-underline-offset:4px; font-size:14px; line-height:1.5; font-weight:600;}
   .project-note{max-width:760px; margin:24px 0 0; font-size:13px; line-height:1.7; color:#5A6573;}
-  .calc-selected{display:none;}
-  #calc .calc-tab{min-height:44px;}
-  #calc .calc-field{min-width:0;}
-  @media (max-width:1099px){
+  @media (max-width:1179px){
     .nav-links{display:none;}
     .mobile-menu{display:block; margin-left:auto;}
     .site-header{flex-wrap:wrap;}
   }
   @media (max-width:880px){
     .site-header{padding:16px 18px; gap:12px;}
+    #cookie{position:relative;inset:auto;z-index:1;max-width:624px;width:calc(100% - 36px);font-size:12px;padding:10px 12px;gap:10px;border:1px solid #344155;box-shadow:none;}
+    #cookie button{padding:10px;}
     .home-section-inner{padding:48px 18px;}
     .service-grid,.project-grid{grid-template-columns:1fr;}
     .service-card{padding:22px;}
     .project-image{aspect-ratio:auto; height:260px;}
-    .hero-media{min-height:0 !important; padding:20px 0 !important; max-height:260px;}
-    .hero-media .hero-photo{height:220px !important; object-fit:cover;}
-    .hero-inset{display:none;}
   }
-  @media (max-width:560px){
+  @media (max-width:640px){
+    .site-header{padding-block:10px;gap:8px;}
+    .mobile-menu{position:static;}
+    .mobile-menu nav{top:100%;right:18px;}
     .header-contact{width:100%; justify-content:space-between; gap:10px;}
     .header-contact .header-quote{font-size:12px !important; padding:12px !important;}
-    .hero-actions .hero-primary{width:100%;}
-    .hero-actions [data-goal]{padding:12px !important; font-size:13px !important;}
-    .hero-self-calc{width:100%;}
-    #calc .calc-fields{grid-template-columns:minmax(0,1fr) !important;}
-    .calc-selected{display:block; margin:7px 0 0; color:#C5CDD8; font-size:12px; line-height:1.6; overflow-wrap:anywhere;}
-    .calc-field input,.calc-field select{font-size:16px !important;}
+  }
+  @media (max-width:560px){
     .lf-consent{display:block;}
     .lf-consent input{vertical-align:middle; margin:0 8px 2px 0;}
   }
 </style>
+<link rel="stylesheet" href="/assets/brand/home.css">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
 (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -149,7 +207,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <noscript><div><img src="https://mc.yandex.ru/watch/110175409" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 </head>
-<body>
+<body id="top">
 
 
 <style>/* cyrillic-ext */
@@ -669,7 +727,6 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <style>
   *{ box-sizing:border-box; }
   body{ margin:0; }
-  @keyframes ringpulse{ 0%{ transform:scale(.9); opacity:.7 } 50%{ transform:scale(1.05); opacity:.25 } 100%{ transform:scale(.9); opacity:.7 } }
   @keyframes scan{ 0%{ transform:translateY(-50%) } 100%{ transform:translateY(50%) } }
 </style>
 
@@ -685,13 +742,18 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 
   <!-- nav -->
   <div class="site-header">
-    <div style="display:flex; align-items:center; gap:11px;">
-      <div style="width:30px; height:30px; border:2px solid #fff; border-radius:50%; position:relative;"><div style="position:absolute; inset:7px; border:1.5px solid #FF5A1F; border-radius:50%;"></div></div>
-      <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:19px; color:#fff; letter-spacing:-.01em;">3D-SCAN<span style="color:#FF5A1F;">·</span>NN</div>
-    </div>
+    <a class="sk-logo" href="#top" aria-label="СканКадр — на главную">
+      <picture>
+        <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="/assets/brand/sk-laser-once.webp">
+        <img width="128" height="128" src="/assets/brand/sk-mark.png" alt="">
+      </picture>
+      <img class="sk-word" width="1000" height="152" src="/assets/brand/sk-word-on-dark.svg" alt="">
+    </a>
     <nav class="nav-links" aria-label="Основная навигация">
       <a href="#services">Услуги</a>
       <a href="#deliverables">Результат</a>
+      <a href="/video/" data-goal="video_gallery">Видео</a>
+      <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик из E57</a>
       <a href="#price">Стоимость</a>
       <a href="#leadform">Контакты</a>
     </nav>
@@ -700,61 +762,66 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       <nav aria-label="Мобильная навигация">
         <a href="#services">Услуги</a>
         <a href="#deliverables">Результат</a>
+        <a href="/video/" data-goal="video_gallery">Видео</a>
+        <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик из E57</a>
         <a href="#price">Стоимость</a>
         <a href="#leadform">Контакты</a>
       </nav>
     </details>
     <div class="header-contact">
       <a href="tel:+79036060054" data-goal="call" style="font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:14px; color:#fff; text-decoration:none;">+7 903 606-00-54</a>
-      <a class="header-quote" href="#leadform" style="font-family:'Manrope',sans-serif; font-weight:700; font-size:13.5px; color:#fff; background:#FF5A1F; padding:11px 18px; border-radius:3px; text-decoration:none;">Запросить расчёт</a>
+      <a class="header-quote" href="#leadform" style="font-family:'Manrope',sans-serif; font-weight:700; font-size:13.5px; color:#fff; background:#FF5A1F; padding:11px 18px; border-radius:3px; text-decoration:none;">Оставить заявку</a>
     </div>
   </div>
 
+  <div id="cookie">
+    <span>Мы используем cookie и Яндекс.Метрику для аналитики. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a>.</span>
+    <button id="cookieOk" type="button">Принять</button>
+  </div>
   <!-- hero body -->
-  <div style="position:relative; max-width:1180px; margin:0 auto; padding:60px 40px 0; display:grid; grid-template-columns:1.04fr 0.96fr; gap:40px; align-items:center;">
-    <div style="padding-bottom:64px;">
-      <div style="display:inline-flex; align-items:center; gap:9px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:600; letter-spacing:.1em; color:#9CC0FF; border:1px solid rgba(120,170,255,.3); padding:8px 13px; border-radius:99px;">
-        <span style="width:7px; height:7px; background:#48E0A0; border-radius:50%;"></span>ЛАЗЕРНОЕ 3D-СКАНИРОВАНИЕ · TRIMBLE X7
-      </div>
-      <h1 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:54px; line-height:1.04; letter-spacing:-.025em; color:#fff; margin:24px 0 0 0; text-wrap:balance;">Лазерное 3D-сканирование и обмеры <span style="color:#5E9BFF;">в Нижнем Новгороде</span></h1>
-      <p style="font-size:17px; line-height:1.6; color:#AAB4C2; margin:22px 0 0 0; max-width:480px;">Обмеряем квартиры, помещения, фасады и промышленные объекты. Подготавливаем облако точек, чертежи DWG / PDF и 3D-модели под задачу вашего проекта. Работаем в Нижегородской области и других регионах России.</p>
-      <p style="font-size:14px; line-height:1.6; color:#C5CDD8; margin:20px 0 0;"><strong style="color:#FF9A72;">Минимальный заказ — от 20 000 ₽.</strong> Стоимость зависит от объекта и состава материалов.</p>
+  <div class="scan-intro" id="marins">
+    <div class="scan-title">
+      <div class="home-eyebrow">ЛАЗЕРНОЕ СКАНИРОВАНИЕ · TRIMBLE X7</div>
+      <h1>Лазерное <b>3D-сканирование</b> и обмеры <span>в Нижнем Новгороде</span></h1>
+      <p class="long-copy">Обмеряем квартиры, помещения, фасады и промышленные объекты в Нижегородской области и других регионах России. Готовим облака точек, чертежи DWG / PDF и 3D-модели. Создаём <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">3D-ролики</a> по нашим обмерам или вашему облаку точек.</p>
+      <p class="short-copy">Сканируем помещения, фасады и промышленные объекты. Готовим чертежи, 3D-модели и ролики по нашим обмерам или вашему облаку точек.</p>
+    </div>
+    <div class="scan-order">
+      <div class="start-rate">Лазерное сканирование&nbsp;— <strong data-price="scan">от 20 000 ₽</strong></div>
+      <a class="start-rate mobile-video" href="?service=video#leadform" data-order="video"><span>3D-ролик по готовому облаку точек&nbsp;—</span> <strong data-price="video">от 5 000 ₽</strong></a>
       <div class="hero-actions">
-        <a href="#leadform" class="hero-primary">Запросить расчёт <span aria-hidden="true" style="margin-left:8px;">→</span></a>
-        <a href="#price" class="hero-self-calc">Указать параметры объекта</a>
-        <a href="https://t.me/frolovr9" data-goal="telegram" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); padding:15px 22px; border-radius:3px; text-decoration:none;">Написать в Telegram</a>
-        <a href="https://max.ru/u/f9LHodD0cOKQJvAxbQRGybXhznQk8_Y7LqODhTtC9LwLBpcAMsGiYcZlj8o" data-goal="max" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); padding:15px 22px; border-radius:3px; text-decoration:none;">Написать в МАХ</a>
-        <a href="tel:+79036060054" data-goal="call" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); padding:15px 22px; border-radius:3px; text-decoration:none;">Позвонить</a>
+        <a href="tel:+79036060054" data-goal="call" class="hero-primary">Позвонить<span>+7 903 606-00-54</span></a>
+        <a href="#leadform" class="hero-secondary">Оставить заявку</a>
       </div>
     </div>
-
-    <!-- hero visual: scanner photo + point cloud inset -->
-    <div class="hero-media" style="position:relative; align-self:stretch; min-height:460px; display:flex; align-items:center; justify-content:center; padding:40px 0 56px;">
-      <div style="position:absolute; width:300px; height:300px; border:1px solid rgba(120,170,255,.28); border-radius:50%; animation:ringpulse 6s ease-in-out infinite; top:30px; right:30px;"></div>
-      <div style="position:relative; width:440px; max-width:100%;">
-        <div style="position:relative; border-radius:12px; overflow:hidden; border:1px solid rgba(120,170,255,.25); box-shadow:0 34px 70px rgba(0,0,0,.5);">
-          <img class="hero-photo" width="720" height="720" loading="eager" decoding="async" src="assets/img/9e511b4c-218a-4e96-ba11-deed2821b28b.webp" alt="Лазерный 3D-сканер Trimble X7" style="display:block; width:100%; height:auto;">
-          <div style="position:absolute; top:14px; left:14px; width:20px; height:20px; border-left:2px solid #5E9BFF; border-top:2px solid #5E9BFF;"></div>
-          <div style="position:absolute; top:14px; right:14px; width:20px; height:20px; border-right:2px solid #5E9BFF; border-top:2px solid #5E9BFF;"></div>
-          <div style="position:absolute; bottom:14px; left:14px; width:20px; height:20px; border-left:2px solid #5E9BFF; border-bottom:2px solid #5E9BFF;"></div>
-          <div style="position:absolute; bottom:14px; right:14px; width:20px; height:20px; border-right:2px solid #5E9BFF; border-bottom:2px solid #5E9BFF;"></div>
-          <div style="position:absolute; top:16px; right:42px; font-family:'IBM Plex Mono',monospace; font-size:10px; color:#fff; background:rgba(14,18,25,.72); border:1px solid rgba(120,170,255,.4); padding:5px 9px; backdrop-filter:blur(2px);">TRIMBLE X7 · ±2 мм</div>
-        </div>
-        <div class="hero-inset" style="position:absolute; bottom:-30px; left:-44px; width:236px; border-radius:9px; overflow:hidden; border:1px solid rgba(120,170,255,.4); box-shadow:0 18px 38px rgba(0,0,0,.55); background:#0E1219;">
-          <img loading="eager" decoding="async" src="assets/img/e9ffe9a6-a0b4-4562-8a34-3df7facb4e64.webp" alt="Облако точек объекта" style="display:block; width:100%; height:134px; object-fit:cover; background:#fff;">
-          <div style="font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:#9CC0FF; padding:7px 10px; border-top:1px solid rgba(120,170,255,.2);">ОБЛАКО ТОЧЕК · 2 480 000 pts</div>
-        </div>
-      </div>
+    <!-- hero visual: featured video -->
+    <!-- video:hero -->
+<figure class="film-hero" id="marins-orbit">
+  <div class="project-player film" data-video="marins-orbit">
+    <video controls playsinline preload="none" src="/assets/video/marins-orbit.mp4" aria-label="Облёт гостиницы Marins"></video>
+    <button type="button" hidden aria-label="Смотреть видео «Облёт гостиницы Marins», 00:24">
+      <img src="/assets/video/marins-orbit.webp" width="1280" height="720" fetchpriority="high" alt="">
+      <span class="film-time">00:24</span>
+    </button>
+  </div>
+  <figcaption><div><strong>Гостиница Marins</strong><small>Ростов-на-Дону</small></div>
+    <a class="start-rate desktop-video" href="?service=video#leadform" data-order="video">3D-ролик по готовому облаку точек&nbsp;— <strong data-price="video">от 5 000 ₽</strong></a>
+    <div class="film-actions">
+      <a href="?service=video#leadform" data-order="video">Хочу такой ролик <span aria-hidden="true">→</span></a>
+      <a href="/video/" data-goal="video_gallery">Другие 3D-ролики</a>
     </div>
+  </figcaption>
+</figure>
+<!-- /video:hero -->
   </div>
 
   <!-- stat bar -->
   <div style="position:relative; max-width:1180px; margin:0 auto; padding:0 40px;">
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.1); font-family:'IBM Plex Mono',monospace;">
+    <div class="hero-stats" style="display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.1); font-family:'IBM Plex Mono',monospace;">
       <div style="padding:22px 24px; border-right:1px solid rgba(255,255,255,.1);"><div style="font-size:26px; font-weight:600; color:#fff;">±2 мм</div><div style="font-size:11px; color:#7B8694; margin-top:5px; letter-spacing:.05em;">ТОЧНОСТЬ ИЗМЕРЕНИЙ</div></div>
       <div style="padding:22px 24px; border-right:1px solid rgba(255,255,255,.1);"><div style="font-size:26px; font-weight:600; color:#fff;">Россия</div><div style="font-size:11px; color:#7B8694; margin-top:5px; letter-spacing:.05em;">ГЕОГРАФИЯ РАБОТ</div></div>
       <div style="padding:22px 24px; border-right:1px solid rgba(255,255,255,.1);"><div style="font-size:26px; font-weight:600; color:#fff;">1–2 дня</div><div style="font-size:11px; color:#7B8694; margin-top:5px; letter-spacing:.05em;">СРОК ВЫЕЗДА</div></div>
-      <div style="padding:22px 24px;"><div style="font-size:26px; font-weight:600; color:#FF7A47;">от 20 000 ₽</div><div style="font-size:11px; color:#7B8694; margin-top:5px; letter-spacing:.05em;">МИНИМАЛЬНЫЙ ЗАКАЗ</div></div>
+      <div style="padding:22px 24px;"><div style="font-size:26px; font-weight:600; color:#FF7A47;">DWG / PDF</div><div style="font-size:11px; color:#7B8694; margin-top:5px; letter-spacing:.05em;">ФОРМАТЫ ЧЕРТЕЖЕЙ</div></div>
     </div>
   </div>
 </div>
@@ -769,12 +836,37 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       <article class="service-card"><h3>Квартиры</h3><p>Обмеры для дизайн-проекта, ремонта и перепланировки.</p><a href="/uslugi/obmery-pomeshcheniy/">Подробнее об обмерах</a></article>
       <article class="service-card"><h3>Коммерческие помещения</h3><p>Обмеры офисов, магазинов и других помещений под проектирование и ремонт.</p><a href="/uslugi/obmery-pomeshcheniy/">Состав работ и стоимость</a></article>
       <article class="service-card"><h3>Фасады</h3><p>Геометрия фасада и обмерные материалы под задачу проекта.</p><a href="/uslugi/skanirovanie-fasadov/">Состав работ и стоимость</a></article>
-      <article class="service-card"><h3>Промышленные объекты</h3><p>Геометрия цехов, оборудования и коммуникаций для реконструкции и монтажа.</p><a href="#leadform">Обсудить промышленный объект</a></article>
-      <article class="service-card"><h3>Объекты культурного наследия</h3><p>Фиксация геометрии и декора для подготовки обмерных материалов.</p><a href="#leadform">Обсудить объект</a></article>
-      <article class="service-card"><h3>Резервуары и конструкции</h3><p>Обмеры технических объектов и подготовка геометрических данных.</p><a href="#leadform">Обсудить обмер</a></article>
+      <article class="service-card"><h3>Промышленные объекты</h3><p>Геометрия цехов, оборудования и коммуникаций для реконструкции и монтажа.</p><a href="?service=industry#leadform" data-order="industry">Обсудить промышленный объект</a></article>
+      <article class="service-card"><h3>Объекты культурного наследия</h3><p>Фиксация геометрии и декора для подготовки обмерных материалов.</p><a href="?service=heritage#leadform" data-order="heritage">Обсудить объект</a></article>
+      <article class="service-card"><h3>Резервуары и конструкции</h3><p>Обмеры технических объектов и подготовка геометрических данных.</p><a href="?service=tank#leadform" data-order="tank">Обсудить обмер</a></article>
     </div>
-    <p class="service-other">Нужна топография, ВЛС или реверс-инжиниринг? <a href="#leadform">Опишите задачу</a>.</p>
+    <section class="e57" aria-labelledby="partner-title">
+      <div>
+        <h3 id="partner-title">Уже есть облако точек?</h3>
+        <p>Создадим 3D-ролик из вашего E57 для сайта, выставки или презентации. Если вы выполняете сканирование для заказчиков, оформим видео под вашим брендом — с вашим логотипом и контактами.</p>
+        <div class="start-rate">3D-ролик по готовому облаку точек&nbsp;— <strong data-price="video">от 5 000 ₽</strong></div>
+      </div>
+      <div class="e57-actions">
+        <a href="?service=video#leadform" data-order="video">Обсудить ролик из E57 <span aria-hidden="true">→</span></a>
+        <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Как это работает</a>
+      </div>
+    </section>
+    <p class="service-other">Нужна топография, ВЛС или реверс-инжиниринг? <a href="?service=scan#leadform" data-order="scan">Опишите задачу</a>.</p>
   </div>
+</section>
+
+<section id="example" class="home-section-inner" aria-labelledby="example-title">
+  <div>
+    <h2 id="example-title" class="home-heading">Что вы получите после сканирования</h2>
+    <p>По данным сканирования подготовим чертежи и 3D-модель, если они нужны для вашего проекта.</p>
+  </div>
+  <figure>
+    <a href="assets/img/59051e1c-5e2c-4fa6-83e4-e8fc02e23767.webp" target="_blank" rel="noopener" aria-label="Открыть пример храма в полном размере">
+      <img src="assets/img/59051e1c-5e2c-4fa6-83e4-e8fc02e23767.webp" width="1177" height="486" loading="lazy" alt="Храм в облаке точек, его 3D-модель и чертёж фасада">
+    </a>
+    <figcaption><span>Облако точек</span><span>3D-модель</span><span>Чертёж</span></figcaption>
+  </figure>
+  <div class="example-links"><a href="#deliverables">Примеры материалов</a><a href="#cases">Проекты →</a></div>
 </section>
 
 <!-- ============ ПРЕИМУЩЕСТВА / ДОВЕРИЕ ============ -->
@@ -797,7 +889,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   </div>
 
   <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:18px;">
-    <div style="border:1px solid #E6EAF1; border-radius:6px; padding:28px; background:#fff;">
+    <div class="scanner-repeat" style="border:1px solid #E6EAF1; border-radius:6px; padding:28px; background:#fff;">
       <div style="width:46px; height:46px; border:1.5px solid #0B5FFF; border-radius:9px; display:flex; align-items:center; justify-content:center; margin-bottom:18px;"><div style="width:18px; height:24px; border:1.5px solid #0B5FFF; border-radius:3px;"></div></div>
       <div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; color:#14181F;">Сканер Trimble X7</div>
       <p style="font-size:14.5px; line-height:1.55; color:#5A6573; margin:9px 0 0 0;">Профессиональное оборудование мирового уровня с автокалибровкой и регистрацией сканов прямо на объекте.</p>
@@ -820,7 +912,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     <div style="border:1px solid #E6EAF1; border-radius:6px; padding:28px; background:#fff;">
       <div style="width:46px; height:46px; border:1.5px solid #0B5FFF; border-radius:9px; display:flex; align-items:center; justify-content:center; margin-bottom:18px;"><div style="width:24px; height:16px; border:1.5px solid #0B5FFF; border-radius:2px; border-left-width:4px;"></div></div>
       <div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; color:#14181F;">Быстрый расчёт</div>
-      <p style="font-size:14.5px; line-height:1.55; color:#5A6573; margin:9px 0 0 0;">Оценим стоимость и сроки в день обращения. Достаточно адреса, площади и фото или плана объекта.</p>
+      <p style="font-size:14.5px; line-height:1.55; color:#5A6573; margin:9px 0 0 0;">Оценим стоимость и сроки в день обращения. Оставьте имя и телефон, чтобы обсудить объект.</p>
     </div>
     <div style="border:1px solid #E6EAF1; border-radius:6px; padding:28px; background:#fff;">
       <div style="width:46px; height:46px; border:1.5px solid #0B5FFF; border-radius:9px; display:flex; align-items:center; justify-content:center; margin-bottom:18px;"><div style="display:flex; gap:3px;"><div style="width:5px; height:20px; background:#0B5FFF;"></div><div style="width:5px; height:14px; background:#0B5FFF;"></div><div style="width:5px; height:22px; background:#0B5FFF;"></div></div></div>
@@ -855,11 +947,20 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:48px;">
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/2c50c825-3873-48c6-ae75-a6d6d01730ee.webp" alt="Облако точек" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Облако точек</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полная цифровая копия объекта в форматах .rcp / .e57 / .pts.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#EDF1F7;"><img loading="lazy" decoding="async" src="assets/img/05dd5c34-e18d-4272-8f44-108dc970bd7a.webp" alt="Чертёж DWG / PDF" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">DWG / PDF</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Обмерные чертежи в рабочих форматах, готовые к проектированию.</p></div></div>
-    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#EDF1F7;"><img loading="lazy" decoding="async" src="assets/img/6f004f32-34b1-4a87-96c7-43c50f0f7ec5.webp" alt="Планы, фасады, разрезы" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Планы, фасады, разрезы</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полный комплект обмерной документации в нужном масштабе.</p></div></div>
+    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#EDF1F7;"><img loading="lazy" decoding="async" src="assets/img/cases/ilyinka-drawing.png" alt="Планы, фасады, разрезы" style="width:100%; height:100%; object-fit:contain; background:white; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Планы, фасады, разрезы</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полный комплект обмерной документации в нужном масштабе.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/2bf2b836-2934-45d1-9e53-91709fa4cb70.webp" alt="3D-модель объекта" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">3D-модель</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Трёхмерная модель объекта для визуализации и проектирования.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#fff;"><img loading="lazy" decoding="async" src="assets/img/cdfa3155-5d6d-478a-bc59-ae8d4688ca87.webp" alt="BIM / Revit модель" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">BIM / Revit</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Информационная модель по вашему техническому заданию.</p></div></div>
-    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/59051e1c-5e2c-4fa6-83e4-e8fc02e23767.webp" alt="Точная геометрия объекта" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Точные размеры и геометрия</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Фактические габариты, отметки и привязки без погрешностей замера.</p></div></div>
+    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/cases/ilyinka-point-cloud.jpg" alt="Геометрия фасада на Ильинке в облаке точек" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Точные размеры и геометрия</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Фактические габариты, высотные отметки и привязки по данным лазерного сканирования.</p></div></div>
   </div>
+  <article class="video-offer">
+    <h3>Видеооблёт объекта</h3>
+    <div>
+      <p>Покажем здание с высоты и проведём камеру по помещениям. Такой ролик удобно открыть на смартфоне или компьютере без специальных программ.</p>
+      <p>Сохраните вид объекта до реконструкции, обсудите геометрию с архитекторами и проектировщиками или покажите результат руководству и инвесторам. С разрешения на публикацию видео можно использовать в рекламе.</p>
+      <p>Видео добавим к облаку точек, чертежам или 3D-модели по согласованию. Состав и стоимость работ определим индивидуально.</p>
+      <a href="/video/" data-goal="video_gallery">Посмотреть примеры видеооблётов ↗</a>
+    </div>
+  </article>
 </section>
 
 <!-- ============ КАК ПРОХОДИТ РАБОТА ============ -->
@@ -884,19 +985,57 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <div class="home-section-inner">
     <span class="home-eyebrow" style="color:#0B5FFF;">РАБОТЫ НАШЕЙ КОМАНДЫ</span>
     <h2 class="home-heading" id="examples-title">Реальные проекты и результаты</h2>
-    <p class="home-intro" style="color:#5A6573;">Помещения, сложные фасады и производственные здания. Показываем задачи заказчиков и материалы, которые подготовили для проектирования.</p>
-    <figure class="project-video" id="marins">
-      <figcaption>
-        <span class="location">Ростов-на-Дону</span>
-        <h3 id="marins-title">Лазерное сканирование гостиницы Marins</h3>
-        <p id="marins-description">В первой половине облёта видны фасады и внутренний двор в облаке точек. Во второй — зимний вид гостиницы.</p>
-        <p class="stations">121 станция сканирования</p>
-      </figcaption>
-      <div class="project-player">
-        <video controls playsinline preload="none" poster="/assets/video/marins-orbit.webp" src="/assets/video/marins-orbit.mp4" aria-labelledby="marins-title" aria-describedby="marins-description"></video>
-        <button type="button" hidden><span>Смотреть облёт · 24 с</span></button>
-      </div>
-    </figure>
+    <p class="home-intro" style="color:#5A6573;">Посмотрите, как выглядят объекты в облаке точек и что можно подготовить по результатам обмеров.</p>
+    <div class="film-grid">
+      <!-- video:selection -->
+<article class="film-card" id="dk-chkalovsk">
+  <div class="project-player film" data-video="dk-chkalovsk">
+    <video controls playsinline preload="none" src="/assets/video/dk-chkalovsk.mp4" aria-label="ДК имени Чкалова в Чкаловске"></video>
+    <button type="button" hidden aria-label="Смотреть видео «ДК имени Чкалова в Чкаловске», 01:43">
+      <img src="/assets/video/dk-chkalovsk.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="film-time">01:43</span>
+    </button>
+  </div>
+  <div class="film-info">
+    <div class="film-meta">01 / Дом культуры · Чкаловск</div>
+    <h3>ДК имени Чкалова в Чкаловске</h3>
+    <p>Камера проходит через залы музея и поднимается в башню. Стены становятся прозрачными, и в кадре появляется золотая винтовая лестница.</p>
+  </div>
+</article>
+<article class="film-card" id="auditorium">
+  <div class="project-player film" data-video="auditorium">
+    <video controls playsinline preload="none" src="/assets/video/auditorium.mp4" aria-label="Зрительный зал и внутренние помещения"></video>
+    <button type="button" hidden aria-label="Смотреть видео «Зрительный зал и внутренние помещения», 01:08">
+      <img src="/assets/video/auditorium.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="film-time">01:08</span>
+    </button>
+  </div>
+  <div class="film-info">
+    <div class="film-meta">02 / Интерьеры</div>
+    <h3>Зрительный зал и внутренние помещения</h3>
+    <p>Пролёт по залу и соседним помещениям. На обмерном плане, разрезе и 3D-модели видны изгиб стен и перепады высот в амфитеатре.</p>
+  </div>
+</article>
+<article class="film-card" id="marins-facade">
+  <div class="project-player film" data-video="marins-facade">
+    <video controls playsinline preload="none" src="/assets/video/marins-facade.mp4" aria-label="Фасад Marins в деталях"></video>
+    <button type="button" hidden aria-label="Смотреть видео «Фасад Marins в деталях», 00:27">
+      <img src="/assets/video/marins-facade.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+      <span class="film-time">00:27</span>
+    </button>
+  </div>
+  <div class="film-info">
+    <div class="film-meta">03 / Гостиница · Ростов-на-Дону</div>
+    <h3>Фасад Marins в деталях</h3>
+    <p>Сравните окна и балконы на одном участке фасада в облаке точек, на обмерном чертеже и в 3D-модели.</p>
+  </div>
+</article>
+<!-- /video:selection -->
+    </div>
+    <div class="film-links">
+      <a href="/video/" data-goal="video_gallery">Смотреть все видео <span aria-hidden="true">↗</span></a>
+      <a href="?service=video#leadform" data-order="video">Заказать 3D-ролик по готовому облаку точек&nbsp;— <strong data-price="video">от 5 000 ₽</strong></a>
+    </div>
     <div class="project-grid">
       <article class="project-card">
         <figure class="project-figure"><a class="project-image" href="/assets/img/cases/cafe-overview.webp" target="_blank" rel="noopener" aria-label="Открыть модель кафе в новой вкладке"><img src="/assets/img/cases/cafe-overview.webp" width="1016" height="852" loading="lazy" decoding="async" alt="Трёхмерная модель кафе с перегородками и инженерными коммуникациями"></a><figcaption>Модель существующего помещения</figcaption></figure>
@@ -908,7 +1047,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       </article>
       <article class="project-card">
         <figure class="project-figure"><a class="project-image" href="/assets/img/cases/plant-model.webp" target="_blank" rel="noopener" aria-label="Открыть модель завода в новой вкладке"><img src="/assets/img/cases/plant-model.webp" width="1235" height="454" loading="lazy" decoding="async" alt="BIM-модель производственного здания Щербинского лифтостроительного завода"></a><figcaption>BIM-модель производственного здания</figcaption></figure>
-        <div class="project-body"><p class="project-category">03 / Промышленные объекты</p><h3>Завод перед реконструкцией</h3><p class="project-meta">Москва · Здание 78 000 м² · 4 месяца</p><dl><dt>Объект и задача</dt><dd>Щербинский лифтостроительный завод: фактическая геометрия для проектирования реконструкции.</dd><dt>Результат</dt><dd>BIM-модель с классификацией и атрибутами элементов.</dd></dl><a class="project-link" href="#leadform">Обсудить промышленный объект →</a></div>
+        <div class="project-body"><p class="project-category">03 / Промышленные объекты</p><h3>Завод перед реконструкцией</h3><p class="project-meta">Москва · Здание 78 000 м² · 4 месяца</p><dl><dt>Объект и задача</dt><dd>Щербинский лифтостроительный завод: фактическая геометрия для проектирования реконструкции.</dd><dt>Результат</dt><dd>BIM-модель с классификацией и атрибутами элементов.</dd></dl><a class="project-link" href="?service=industry#leadform" data-order="industry">Обсудить промышленный объект →</a></div>
       </article>
     </div>
     <p class="project-note">Указаны сроки этих проектов. Состав материалов, стоимость и срок работ по вашему объекту согласуем отдельно.</p>
@@ -917,168 +1056,29 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 </section>
 
 <!-- ============ СТОИМОСТЬ + ЗАПРОС ============ -->
-<section id="price" tabindex="-1" style="max-width:1180px; margin:0 auto; padding:96px 40px;">
-  <div style="display:flex; align-items:center; gap:9px; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; letter-spacing:.1em; color:#0B5FFF;"><span style="width:7px; height:7px; background:#0B5FFF; border-radius:50%;"></span>СТОИМОСТЬ</div>
-  <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:38px; line-height:1.1; letter-spacing:-.02em; color:#14181F; margin:16px 0 0 0; max-width:640px;">Рассчитаем стоимость под вашу задачу</h2>
-  <p style="font-size:16px; line-height:1.6; color:#5A6573; margin:14px 0 0 0; max-width:620px;">Минимальный заказ — <strong style="color:#14181F;">от 20 000 ₽</strong>. Итоговая стоимость зависит от площади, сложности, типа объекта и требуемого результата. Укажите параметры объекта — подготовим индивидуальное предложение с учётом объёма работ, сроков и текущей загрузки.</p>
-
-  <style>
-  .calc-tab{font-family:'Manrope',sans-serif;font-weight:600;font-size:13.5px;padding:10px 16px;border-radius:4px;cursor:pointer;background:rgba(255,255,255,.06);color:#C5CDD8;border:1px solid rgba(255,255,255,.16);transition:all .15s;}
-  .calc-tab.is-active{background:#FF5A1F;color:#fff;border-color:#FF5A1F;}
-  .calc-field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;color:#9CC0FF;margin-bottom:7px;}
-  .calc-field input,.calc-field select{width:100%;font-family:'Manrope',sans-serif;font-size:14px;color:#fff;background:rgba(255,255,255,.05);border:1px solid rgba(120,170,255,.22);border-radius:5px;padding:11px 12px;outline:none;}
-  .calc-field select option{color:#14181F;}
-  .calc-field input:focus,.calc-field select:focus{border-color:#5E9BFF;}
-  .calc-note{font-size:12px;color:#7B8694;line-height:1.5;margin-top:10px;}
-  .calc-check{display:flex;align-items:center;gap:9px;font-size:13.5px;color:#C5CDD8;cursor:pointer;}
-  .calc-check input{width:16px;height:16px;accent-color:#FF5A1F;}
-  .calc-pane{display:none;}
-  .calc-pane.is-active{display:block;}
-  @media(max-width:860px){#calc .calc-grid{grid-template-columns:1fr !important;}}
-</style>
-<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:44px;">
-  <div style="border:1px solid #E6EAF1; border-radius:8px; padding:24px; background:#fff; display:flex; justify-content:space-between; align-items:center;"><div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Помещение / квартира</div><p style="font-size:13.5px; color:#6B7686; margin:5px 0 0 0;">Обмер под дизайн и проектирование</p></div><div style="font-family:'IBM Plex Mono',monospace; font-weight:600; color:#0B5FFF; font-size:14px; white-space:nowrap;">от 20 000 ₽</div></div>
-  <div style="border:1px solid #E6EAF1; border-radius:8px; padding:24px; background:#fff; display:flex; justify-content:space-between; align-items:center;"><div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Фасад здания</div><p style="font-size:13.5px; color:#6B7686; margin:5px 0 0 0;">Обследование, реставрация, ОКН</p></div><div style="font-family:'IBM Plex Mono',monospace; font-weight:600; color:#0B5FFF; font-size:14px; white-space:nowrap;">от 25 000 ₽</div></div>
-  <div style="border:1px solid #E6EAF1; border-radius:8px; padding:24px; background:#fff; display:flex; justify-content:space-between; align-items:center;"><div><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Промышленный объект</div><p style="font-size:13.5px; color:#6B7686; margin:5px 0 0 0;">Топо, резервуары, реверс</p></div><div style="font-family:'IBM Plex Mono',monospace; font-weight:600; color:#0B5FFF; font-size:14px; white-space:nowrap;">от 20 000 ₽</div></div>
-</div>
-
-<div id="calc" style="background:#0E1219; border-radius:12px; padding:34px; margin-top:20px; position:relative; overflow:hidden;">
-  <div style="position:absolute; inset:0; background-image:radial-gradient(rgba(120,170,255,.5) 1px, transparent 1.3px); background-size:18px 18px; opacity:.12;"></div>
-  <div style="position:relative;">
-    <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.1em; color:#9CC0FF;">ЗАПРОС НА РАСЧЁТ СТОИМОСТИ</div>
-    <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;">
-      <button class="calc-tab is-active" data-tab="interior">Помещения</button>
-      <button class="calc-tab" data-tab="facade">Фасады</button>
-      <button class="calc-tab" data-tab="topo">Топо / ВЛС</button>
-      <button class="calc-tab" data-tab="tanks">Резервуары</button>
-      <button class="calc-tab" data-tab="reverse">Реверс</button>
+<section id="price" tabindex="-1" aria-labelledby="price-title">
+  <div class="home-section-inner">
+    <div>
+      <h2 id="price-title" class="home-heading">Узнать стоимость</h2>
+      <p>Расскажите, что нужно сделать. Обсудим детали и назовём стоимость.</p>
+      <div class="hero-actions">
+        <a href="tel:+79036060054" data-goal="call" class="hero-primary">Позвонить<span>+7 903 606-00-54</span></a>
+        <a href="#leadform" class="hero-secondary">Оставить заявку</a>
+      </div>
     </div>
-
-    <p class="calc-note">Выберите направление и нужные материалы. Площадь и другие размеры можно оставить пустыми, если они пока неизвестны.</p>
-    <div class="calc-grid" style="display:grid; grid-template-columns:1.45fr 1fr; gap:26px; margin-top:26px; align-items:start;">
-      <div>
-        <div class="calc-pane is-active" data-pane="interior">
-          <div class="calc-fields" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-            <div class="calc-field"><label for="area">Площадь, м²</label><input id="area" type="number" min="0.01" step="any" placeholder="Если известно"></div>
-            <div class="calc-field"><label for="interiorService">Результат</label><select id="interiorService">
-              <option>Только сканирование, цвет</option>
-              <option>Только сканирование, ч/б</option>
-              <option>Скан + чертёж план</option>
-              <option>Скан + план + видимые инженерные сети</option>
-              <option>Скан + план + 3D модель</option>
-              <option>3D модель с видимыми инженерными сетями</option>
-              <option>3D модель с инж. сетями, Archicad</option>
-            </select></div>
-            <div class="calc-field"><label for="lod">Детализация</label><select id="lod"><option>LOD200</option><option>LOD300</option></select></div>
-            <div class="calc-field"><label for="distance">Км от Нижнего Новгорода</label><input id="distance" type="number" min="0" step="any" placeholder="Если известно"></div>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:18px; margin-top:16px;">
-            <label class="calc-check"><input id="heritage" type="checkbox"> Культурное наследие</label>
-            <label class="calc-check"><input id="deviations" type="checkbox"> Отклонения на чертеже</label>
-            <label class="calc-check"><input id="urgent" type="checkbox"> Сложный / срочный объект</label>
-          </div>
-        </div>
-
-        <div class="calc-pane" data-pane="facade">
-          <div class="calc-fields" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-            <div class="calc-field"><label for="facadeArea">Площадь фасада, м²</label><input id="facadeArea" type="number" min="0.01" step="any" placeholder="Если известно"></div>
-            <div class="calc-field"><label for="facadeScan">Сканирование</label><select id="facadeScan">
-              <option>До 50 м, ч/б</option>
-              <option>До 50 м, цвет</option>
-              <option>50-200 м, ч/б</option>
-              <option>50-200 м, цвет</option>
-              <option>Лепнина, цвет</option>
-            </select></div>
-            <div class="calc-field"><label for="facadeDrawing">Чертежи</label><select id="facadeDrawing">
-              <option>Не нужны</option>
-              <option>Простой фасад</option>
-              <option>Сложная геометрия</option>
-              <option>Отклонения от плоскости</option>
-              <option>Детальная лепнина</option>
-              <option>Лепнина + повреждения</option>
-            </select></div>
-            <div class="calc-field"><label for="facadeModel">3D модель</label><select id="facadeModel">
-              <option>Не нужна</option>
-              <option>Простой LOD200</option>
-              <option>Простой LOD300</option>
-              <option>Простой LOD400</option>
-              <option>Сложный LOD300</option>
-              <option>Сложный с лепниной</option>
-            </select></div>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:18px; margin-top:16px;">
-            <label class="calc-check"><input id="ortho" type="checkbox"> Ортофото / фотограмметрия</label>
-            <label class="calc-check"><input id="lift" type="checkbox"> Автовышка или мачта</label>
-            <label class="calc-check"><input id="facadeHeritage" type="checkbox"> Культурное наследие</label>
-          </div>
-        </div>
-
-        <div class="calc-pane" data-pane="topo">
-          <div class="calc-fields" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-            <div class="calc-field"><label for="hectares">Площадь, га</label><input id="hectares" type="number" min="0.01" step="any" placeholder="Если известно"></div>
-            <div class="calc-field"><label for="topoMethod">Метод</label><select id="topoMethod">
-              <option>Наземно / SLAM / RTK</option>
-              <option>ВЛС, воздушное сканирование</option>
-            </select></div>
-            <div class="calc-field"><label for="topoResult">Результат</label><select id="topoResult">
-              <option>ЦММ + облако</option>
-              <option>Топо без сетей</option>
-              <option>Топо с сетями и согласованиями</option>
-            </select></div>
-            <div class="calc-field"><label for="topoLocation">Локация</label><select id="topoLocation">
-              <option>Нижний Новгород / область</option>
-              <option>Другой регион России, командировочные отдельно</option>
-            </select></div>
-          </div>
-          <div class="calc-note">Стоимость воздушного сканирования согласуем после уточнения территории и состава материалов.</div>
-        </div>
-
-        <div class="calc-pane" data-pane="tanks">
-          <div class="calc-fields" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-            <div class="calc-field"><label for="tankCount">Количество резервуаров</label><input id="tankCount" type="number" min="1" placeholder="Если известно"></div>
-            <div class="calc-field"><label for="tankVolume">Объём одного резервуара</label><select id="tankVolume">
-              <option>До 50 м³</option>
-              <option>Более 50 м³</option>
-              <option>400-1000 м³</option>
-              <option>5000 м³</option>
-              <option>10000 м³</option>
-            </select></div>
-            <div class="calc-field"><label for="tankType">Тип</label><select id="tankType"><option>Наземный</option><option>Подземный</option><option>С секциями / конусное дно</option></select></div>
-            <div class="calc-field"><label for="tankDocs">Документы</label><select id="tankDocs"><option>Только таблица</option><option>Документы/сертификаты</option><option>Поверка/калибровка</option></select></div>
-          </div>
-        </div>
-
-        <div class="calc-pane" data-pane="reverse">
-          <div class="calc-fields" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
-            <div class="calc-field"><label for="partCount">Количество деталей</label><input id="partCount" type="number" min="1" placeholder="Если известно"></div>
-            <div class="calc-field"><label for="accuracy">Точность</label><select id="accuracy">
-              <option>Более 1 мм</option>
-              <option>0.5-1 мм</option>
-              <option>0.1-0.5 мм</option>
-              <option>0.05-0.1 мм</option>
-              <option>Менее 0.05 мм</option>
-            </select></div>
-            <div class="calc-field"><label for="cad">CAD-модель</label><select id="cad"><option>Не нужна</option><option>STP / CAD-модель</option></select></div>
-          </div>
-          <div class="calc-note">Для расчёта стоимости реверс-инжиниринга уточним геометрию деталей, точность и необходимые материалы.</div>
-        </div>
-      </div>
-
-      <!-- Request summary -->
-      <div style="border:1px solid rgba(120,170,255,.25); border-radius:10px; padding:24px; background:rgba(255,255,255,.02);">
-        <div style="font-family:'IBM Plex Mono',monospace; font-size:11px; color:#7B8694;">ИНДИВИДУАЛЬНОЕ ПРЕДЛОЖЕНИЕ</div>
-        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:28px; color:#FF7A47; margin-top:10px;">Стоимость — по запросу</div>
-        <p style="font-size:14px; color:#C5CDD8; line-height:1.6;">Учтём особенности объекта, состав работ и текущую загрузку. Подготовим предложение после уточнения задачи.</p>
-        <p id="requestSummary" style="font-size:13px; color:#9CC0FF; line-height:1.7; white-space:pre-line; overflow-wrap:anywhere;"></p>
-        <div style="display:flex; flex-direction:column; gap:9px; margin-top:20px;">
-          <a href="#leadform" id="sendQuoteBtn" style="text-align:center; font-weight:700; font-size:14px; color:#fff; background:#FF5A1F; padding:13px 18px; border-radius:4px; text-decoration:none;">Перейти к заявке на расчёт</a>
-        </div>
-        <p style="font-size:11.5px; color:#7B8694; margin:16px 0 0 0; line-height:1.5;">На следующем шаге оставьте контакты и отправьте заявку. Стоимость и сроки согласуем лично.</p>
-      </div>
+    <div class="rates">
+      <a class="start-rate" href="?service=scan#leadform" data-order="scan">Лазерное сканирование&nbsp;— <strong data-price="scan">от 20 000 ₽</strong></a>
+      <a class="start-rate" href="?service=video#leadform" data-order="video">3D-ролик по готовому облаку точек&nbsp;— <strong data-price="video">от 5 000 ₽</strong></a>
+      <p>Выезд и сканирование в стоимость ролика по готовому облаку не входят.</p>
+      <a href="?service=flyover#leadform" data-order="flyover">Нужны обмеры и ролик? Обсудим объект и назовём общую стоимость.</a>
+    </div>
+    <div class="specific-rates">
+      <a href="/uslugi/obmery-pomeshcheniy/">Помещение / квартира — <span data-price="scan">от 20 000 ₽</span></a>
+      <a href="/uslugi/skanirovanie-fasadov/">Фасад здания — <span data-price="facade">от 25 000 ₽</span></a>
+      <a href="?service=industry#leadform" data-order="industry">Промышленный объект — <span data-price="scan">от 20 000 ₽</span></a>
     </div>
   </div>
-</div>
-  </section>
+</section>
 
 <!-- ============ FAQ ============ -->
 <section id="faq" style="background:#F7F9FC; border-top:1px solid #EDF0F5; border-bottom:1px solid #EDF0F5;">
@@ -1141,7 +1141,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
             <span style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:17px; color:#14181F; flex:1;">От чего зависит цена?</span>
             <span class="faq-sign" style="font-family:'IBM Plex Mono',monospace; font-size:18px; color:#0B5FFF; line-height:1;">+</span>
           </div>
-          <p class="faq-answer" style="display:none; font-size:14.5px; line-height:1.6; color:#5A6573; margin:14px 0 0 38px;">От площади и сложности объекта, типа объекта, требуемого состава результата (облако, чертежи, 3D, BIM) и удалённости. Минимальный заказ — от 20 000 ₽.</p>
+          <p class="faq-answer" style="display:none; font-size:14.5px; line-height:1.6; color:#5A6573; margin:14px 0 0 38px;">От площади и сложности объекта, типа объекта, требуемого состава результата (облако, чертежи, 3D, BIM) и удалённости. Минимальный заказ на сканирование — <span data-price="scan">от 20 000 ₽</span>.</p>
         </div>
     </div>
   </div>
@@ -1151,25 +1151,29 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <section id="leadform" tabindex="-1" style="position:relative; background:#0E1219; overflow:hidden;">
   <div style="position:absolute; inset:0; background-image:radial-gradient(rgba(120,170,255,.55) 1px, transparent 1.4px); background-size:18px 18px; opacity:.2;"></div>
   <div style="position:absolute; top:-120px; left:50%; transform:translateX(-50%); width:560px; height:560px; background:radial-gradient(circle, rgba(11,95,255,.28), transparent 62%);"></div>
-  <div style="position:relative; max-width:840px; margin:0 auto; padding:104px 40px; text-align:center;">
-    <div style="display:inline-flex; align-items:center; gap:9px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:600; letter-spacing:.1em; color:#9CC0FF; border:1px solid rgba(120,170,255,.3); padding:8px 13px; border-radius:99px;"><span style="width:7px; height:7px; background:#48E0A0; border-radius:50%;"></span>ОТВЕТИМ В ДЕНЬ ОБРАЩЕНИЯ</div>
-    <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:42px; line-height:1.1; letter-spacing:-.02em; color:#fff; margin:22px 0 0 0; text-wrap:balance;">Подскажем оптимальный формат работ и стоимость</h2>
-    <p style="font-size:17px; line-height:1.6; color:#AAB4C2; margin:18px auto 0; max-width:560px;">Пришлите адрес, площадь и фото или план объекта — быстро оценим задачу, сроки и подберём подходящий результат.</p>
-    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:34px;">
-      <a href="https://t.me/frolovr9" data-goal="telegram" style="display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:15.5px; color:#fff; background:#FF5A1F; padding:16px 28px; border-radius:3px; text-decoration:none; box-shadow:0 10px 28px rgba(255,90,31,.34);">Написать в Telegram</a>
-      <a href="https://max.ru/u/f9LHodD0cOKQJvAxbQRGybXhznQk8_Y7LqODhTtC9LwLBpcAMsGiYcZlj8o" data-goal="max" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); padding:15px 24px; border-radius:3px; text-decoration:none;">Написать в МАХ</a>
-      <a href="tel:+79036060054" data-goal="call" style="display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); padding:15px 24px; border-radius:3px; text-decoration:none;">Позвонить</a>
-    </div>
-
-    <p style="font-size:14px; line-height:1.7; color:#C5CDD8; max-width:580px; margin:28px auto 0;">Для первого обращения достаточно имени и телефона. Если знаете площадь и нужный результат, укажите их ниже — это поможет подготовить расчёт.</p>
-    <form id="leadForm" action="https://formspree.io/f/mlgybbgv" method="POST" accept-charset="UTF-8" style="max-width:640px; margin:38px auto 0; background:#fff; border-radius:12px; padding:32px; text-align:left; box-shadow:0 24px 60px rgba(0,0,0,.4);">
-      <div class="lf-row">
-        <div class="lf-field"><label for="lfName">Имя *</label><input type="text" id="lfName" name="name" autocomplete="name" required></div>
-        <div class="lf-field"><label for="lfPhone">Телефон *</label><input type="tel" id="lfPhone" name="Телефон" autocomplete="tel" required placeholder="+7 (___) ___-__-__"></div>
+  <div class="lead-inner" style="position:relative; max-width:840px; margin:0 auto; padding:104px 40px; text-align:center;">
+    <h2 class="home-heading">Оставить заявку</h2>
+    <p class="lead-copy">Оставьте имя и телефон. Мы перезвоним, уточним задачу и назовём стоимость.</p>
+    <form id="leadForm" class="ym-hide-content" action="https://formspree.io/f/mlgybbgv" method="POST" accept-charset="UTF-8" style="max-width:640px; margin:20px auto 0; background:#fff; border-radius:12px; padding:32px; text-align:left; box-shadow:0 24px 60px rgba(0,0,0,.4);">
+      <div class="lf-field"><label for="lfResult">Услуга и результат</label><select class="ym-disable-keys" id="lfResult" aria-describedby="lfIntro" name="Желаемый результат">
+        <option value="">Лазерное сканирование</option>
+        <option>Облако точек</option>
+        <option>DWG / PDF</option>
+        <option>3D-модель</option>
+        <option>BIM / Revit</option>
+        <option value="Видеооблёт объекта">3D-ролик с выездом на обмеры</option>
+        <option value="Видео из своего облака">3D-ролик по моему облаку точек</option>
+      </select>
+        <div id="videoOptions" role="group" aria-label="Условия заказа ролика" hidden>
+          <button type="button" data-mode="video">У меня есть облако точек</button>
+          <button type="button" data-mode="flyover">Нужны обмеры и ролик</button>
+        </div>
+        <div id="lfIntro" aria-live="polite">
+          <p id="remoteHint" hidden>Создание 3D-ролика по готовому облаку точек — <span data-price="video">от 5 000 ₽</span>. Точную стоимость назовём после просмотра облака и обсуждения задачи. Выезд не нужен. Способ передачи облака согласуем отдельно.</p>
+          <p id="onsiteHint" hidden>Выезжаем на обмеры и создаём ролик. Общую стоимость согласуем индивидуально после обсуждения объекта.</p>
+        </div>
       </div>
-      <div class="lf-row">
-        <div class="lf-field"><label>Адрес или площадь объекта</label><input type="text" name="Адрес/площадь"></div>
-        <div class="lf-field"><label>Тип объекта</label><select name="Тип объекта">
+      <div id="lfScan" class="lf-field"><label for="lfType">Тип объекта (необязательно)</label><select class="ym-disable-keys" id="lfType" name="Тип объекта">
           <option value="">— не выбрано —</option>
           <option>Помещение / квартира</option>
           <option>Фасад</option>
@@ -1177,39 +1181,41 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
           <option>Объект культурного наследия (ОКН)</option>
           <option>Резервуар</option>
         </select></div>
+      <div class="lf-row">
+        <div class="lf-field"><label for="lfName">Имя *</label><input class="ym-disable-keys" type="text" id="lfName" name="name" autocomplete="name" required></div>
+        <div class="lf-field"><label for="lfPhone">Телефон *</label><input class="ym-disable-keys" type="tel" id="lfPhone" name="Телефон" autocomplete="tel" required placeholder="+7 (___) ___-__-__"></div>
       </div>
-      <div class="lf-field"><label>Желаемый результат</label><select name="Желаемый результат">
-        <option value="">— не выбрано —</option>
-        <option>Облако точек</option>
-        <option>DWG / PDF</option>
-        <option>3D-модель</option>
-        <option>BIM / Revit</option>
-      </select></div>
-      <div class="lf-field"><label>Комментарий</label><textarea name="Комментарий" rows="3"></textarea></div>
-      <p style="font-size:13.5px; line-height:1.6; color:#5A6573; margin:0 0 16px;">Фото и планы объекта можно отправить в <a href="https://max.ru/u/f9LHodD0cOKQJvAxbQRGybXhznQk8_Y7LqODhTtC9LwLBpcAMsGiYcZlj8o" data-goal="max" style="color:#0B5FFF;">MAX</a>, <a href="https://t.me/frolovr9" data-goal="telegram" style="color:#0B5FFF;">Telegram</a> или <a href="mailto:frolovr9@gmail.com" data-goal="email" style="color:#0B5FFF;">на почту</a>.</p>
-      <input type="hidden" name="Параметры для расчёта" id="lfQuote">
-      <p id="lfQuotePreview" hidden style="font-size:13px; line-height:1.7; color:#5A6573; white-space:pre-line; overflow-wrap:anywhere;"></p>
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-      <label class="lf-consent"><input type="checkbox" id="lfConsent" required> Я согласен на <a href="privacy.html" target="_blank" style="color:#0B5FFF;">обработку персональных данных</a></label>
+      <div class="lf-field"><label for="lfComment">Комментарий (необязательно)</label><textarea class="ym-disable-keys" id="lfComment" name="Комментарий" rows="2"></textarea></div>
+      <input class="ym-disable-keys" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <label class="lf-consent"><input class="ym-disable-keys" type="checkbox" id="lfConsent" required> Я согласен на <a href="privacy.html" target="_blank" style="color:#0B5FFF;">обработку персональных данных</a></label>
       <div id="lfCaptcha" data-sitekey="" hidden style="margin-top:16px"></div>
-      <button type="submit" class="lf-submit">Отправить заявку</button>
+      <button type="submit" class="lf-submit">Заказать обратный звонок</button>
       <div id="lfMsg" class="lf-msg" role="status" aria-live="polite"></div>
     </form>
+    <div class="lead-contacts"><a id="lfCall" href="tel:+79036060054" data-goal="call">+7 903 606-00-54</a> <p style="font-size:13.5px; line-height:1.6; color:#C5CDD8; margin:8px 0;">Также можно написать в <a href="https://max.ru/u/f9LHodD0cOKQJvAxbQRGybXhznQk8_Y7LqODhTtC9LwLBpcAMsGiYcZlj8o" data-goal="max" style="color:#a9ccff;">MAX</a>, <a href="https://t.me/frolovr9" data-goal="telegram" style="color:#a9ccff;">Telegram</a> или <a href="mailto:frolovr9@gmail.com" data-goal="email" style="color:#a9ccff;">электронную почту</a>.</p></div>
   </div>
 </section>
 
 <!-- ============ FOOTER ============ -->
-<footer style="background:#0A0D12; color:#8A96A6;">
-  <div style="max-width:1180px; margin:0 auto; padding:48px 40px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; border-bottom:1px solid rgba(255,255,255,.07);">
-    <div style="display:flex; align-items:center; gap:11px;">
-      <div style="width:28px; height:28px; border:2px solid #fff; border-radius:50%; position:relative;"><div style="position:absolute; inset:6px; border:1.5px solid #FF5A1F; border-radius:50%;"></div></div>
-      <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:17px; color:#fff;">3D-SCAN<span style="color:#FF5A1F;">·</span>NN</div>
-    </div>
-    <div style="font-size:14px; color:#AAB4C2; max-width:420px; line-height:1.5;">Лазерное 3D-сканирование и точные обмеры объектов. Нижегородская область и другие регионы России.</div>
-    <div style="text-align:right;"><a href="tel:+79036060054" data-goal="call" style="font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:16px; color:#fff; text-decoration:none;">+7 903 606-00-54</a><div style="font-size:13px; margin-top:5px;"><a href="mailto:frolovr9@gmail.com" data-goal="email" style="color:#AAB4C2; text-decoration:none;">frolovr9@gmail.com</a></div></div>
+<footer class="home-footer" style="background:#0A0D12; color:#8A96A6;">
+  <div class="foot-top" style="max-width:1180px; margin:0 auto; padding:48px 40px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; border-bottom:1px solid rgba(255,255,255,.07);">
+    <a class="sk-logo" href="#top" aria-label="СканКадр — на главную">
+      <picture>
+        <source type="image/webp" srcset="/assets/brand/sk-mark.webp">
+        <img width="128" height="128" src="/assets/brand/sk-mark.png" alt="">
+      </picture>
+      <img class="sk-word" width="1000" height="152" src="/assets/brand/sk-word-on-dark.svg" alt="">
+    </a>
+    <div style="font-size:14px; color:#AAB4C2; max-width:420px; line-height:1.5;">Лазерное сканирование и 3D-ролики по облакам точек.<br>Нижегородская область и другие регионы России.</div>
+    <nav class="work-links" aria-label="Больше наших работ">
+      <strong>Больше наших работ</strong>
+      <div><a href="https://vk.ru/club244383760" target="_blank" rel="noopener noreferrer">ВКонтакте</a><a href="https://vkvideo.ru/@club244383760" target="_blank" rel="noopener noreferrer">VK Видео</a><a href="https://rutube.ru/channel/84165798/" target="_blank" rel="noopener noreferrer">RUTUBE</a></div>
+    </nav>
+    <div class="footer-contact"><a href="tel:+79036060054" data-goal="call" style="font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:16px; color:#fff; text-decoration:none;">+7 903 606-00-54</a><div style="font-size:13px; margin-top:5px;"><a href="mailto:frolovr9@gmail.com" data-goal="email" style="color:#AAB4C2; text-decoration:none;">frolovr9@gmail.com</a></div></div>
   </div>
-  <div style="max-width:1180px; margin:0 auto; padding:20px 40px; font-size:12.5px; color:#5A6573; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
-    <div>© 2026 3D-Scan NN · ИП Фролов Роман Александрович · ИНН 525903804858</div>
+  <div style="max-width:1180px; margin:0 auto; padding:20px 40px; font-size:12.5px; color:#AAB4C2; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+    <div>© 2026 СканКадр · ИП Фролов Роман Александрович · ИНН 525903804858</div>
+    <a href="privacy.html" style="color:inherit;text-underline-offset:3px;">Политика конфиденциальности</a>
     <div>Работаем с физическими и юридическими лицами по договору · Оборудование Trimble X7</div>
   </div>
 </footer>
@@ -1237,57 +1243,6 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 
 })();
 </script>
-<script id="quote-request">
-(function(){
-  var calc=document.getElementById('calc');
-  var tabs=Array.from(calc.querySelectorAll('.calc-tab'));
-  var panes=Array.from(calc.querySelectorAll('.calc-pane'));
-  var current='interior';
-  var hidden=document.getElementById('lfQuote');
-  var preview=document.getElementById('lfQuotePreview');
-  function fields(){return Array.from(panes.find(function(p){return p.dataset.pane===current;}).querySelectorAll('input,select'));}
-  function describe(){
-    var title=tabs.find(function(t){return t.dataset.tab===current;}).textContent.trim();
-    var lines=fields().filter(function(input){return input.type!=='checkbox'||input.checked;}).map(function(input){
-      var label=input.labels[0].textContent.trim();
-      var value=input.type==='checkbox'?'Да':input.tagName==='SELECT'?input.options[input.selectedIndex].text:input.value.trim()||'Не указано';
-      return label+': '+value;
-    });
-    return title+'\n'+lines.join('\n');
-  }
-  function transfer(text){
-    hidden.value=text;
-    preview.textContent=text;
-    preview.hidden=false;
-  }
-  function update(){
-    var text=describe();
-    document.getElementById('requestSummary').textContent=text;
-    if(hidden.value)transfer(text);
-  }
-  window.validateQuoteRequest=function(){return fields().every(function(input){return input.reportValidity();});};
-  tabs.forEach(function(tab){
-    tab.addEventListener('click',function(){
-      current=tab.dataset.tab;
-      tabs.forEach(function(t){t.classList.toggle('is-active',t===tab);});
-      panes.forEach(function(p){p.classList.toggle('is-active',p.dataset.pane===current);});
-      update();
-    });
-  });
-  calc.querySelectorAll('input,select').forEach(function(input){input.addEventListener('input',update);});
-  document.getElementById('sendQuoteBtn').addEventListener('click',function(event){
-    if(!window.validateQuoteRequest()){event.preventDefault();return;}
-    transfer(describe());
-    // Preserve the existing goal: transition from parameters to the lead form.
-    try{if(window.ym&&window.METRIKA_ID)ym(window.METRIKA_ID,'reachGoal','calc');}catch(e){}
-  });
-  update();
-})();
-</script>
-<div id="cookie">
-  <span>Мы используем cookie и Яндекс.Метрику для аналитики. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a>.</span>
-  <button id="cookieOk" type="button">Принять</button>
-</div>
 <script>
 (function(){
   function ymGoal(g){try{if(window.ym&&window.METRIKA_ID&&window.METRIKA_ID!=="XXXXXXXX")ym(window.METRIKA_ID,"reachGoal",g);}catch(e){}}
@@ -1356,15 +1311,74 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     document.head.appendChild(captchaScript);
   }
   if(siteKey)loadCaptcha();
-  if(f){f.addEventListener('submit',async function(ev){
+  if(f){
+    var result=f.elements['Желаемый результат'];
+    var partner='Видео из своего облака', flyover='Видеооблёт объекта';
+    var objectType=f.elements['Тип объекта'];
+    var types={interior:'Помещение / квартира',facade:'Фасад',industry:'Промышленный объект',
+      heritage:'Объект культурного наследия (ОКН)',tank:'Резервуар'};
+    var modes=document.querySelectorAll('[data-mode]');
+    function selectService(kind){
+      result.value=kind==='video'?partner:kind==='flyover'?flyover:'';
+      objectType.value=types[kind] || '';
+      updateResult();
+    }
+    function updateResult(){
+      var remote=result.value===partner, onsite=result.value===flyover;
+      document.getElementById('lfScan').hidden=remote || onsite;
+      objectType.disabled=remote || onsite;
+      document.getElementById('videoOptions').hidden=!remote && !onsite;
+      document.getElementById('remoteHint').hidden=!remote;
+      document.getElementById('onsiteHint').hidden=!onsite;
+      modes.forEach(function(button){
+        button.setAttribute('aria-pressed',String(button.dataset.mode==='video'?remote:onsite));
+      });
+    }
+    function syncService(){
+      updateResult();
+      if(!window.history)return;
+      var url=new URL(location.href);
+      var kind=result.value===partner?'video':result.value===flyover?'flyover':
+        Object.keys(types).find(function(key){return types[key]===objectType.value;});
+      if(kind)url.searchParams.set('service',kind);
+      else url.searchParams.delete('service');
+      history.replaceState(null,'',url);
+    }
+    modes.forEach(function(button){
+      button.addEventListener('click',function(){
+        result.value=button.dataset.mode==='video'?partner:flyover;
+        syncService();
+      });
+    });
+    selectService(new URLSearchParams(location.search).get('service'));
+    document.querySelectorAll('a[data-order]').forEach(function(link){
+      link.addEventListener('click',function(event){
+        if(event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button!==0)return;
+        event.preventDefault();
+        selectService(link.dataset.order);
+        var url=new URL(window.location.href);
+        url.searchParams.set('service',link.dataset.order);
+        url.hash='leadform';
+        history.pushState(null,'',url);
+        var target=document.getElementById('leadform');
+        target.focus({preventScroll:true});
+        target.scrollIntoView();
+        ymGoal('form_open');
+      });
+    });
+    window.addEventListener('popstate',function(){
+      if(location.hash==='#leadform')selectService(new URLSearchParams(location.search).get('service'));
+    });
+    result.addEventListener('change',syncService);
+    objectType.addEventListener('change',syncService);
+  }
+  if(f)f.addEventListener('submit',async function(ev){
     ev.preventDefault();
     var btn=f.querySelector('.lf-submit');
     if(btn.disabled)return;
     var msg=document.getElementById('lfMsg'); msg.className='lf-msg';
     if(f._gotcha.value)return;
-    if(window.validateQuoteRequest && document.getElementById('lfQuote').value && !window.validateQuoteRequest()){
-      msg.textContent='Проверьте параметры объекта выше.';msg.className='lf-msg err';return;
-    }
+    var requested=result.value;
     var name=f.elements['name'], phone=f.elements['Телефон'], consent=document.getElementById('lfConsent');
     var ok=true;
     [name,phone].forEach(function(el){var bad=!el.value.trim(); el.classList.toggle('lf-invalid',bad); if(bad)ok=false;});
@@ -1378,7 +1392,15 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     btn.disabled=true;
     btn.textContent='Отправляем…';
     try{
-      var data=new FormData(f);
+      var data=new FormData();
+      data.set('name',name.value.trim());
+      data.set('Телефон',phone.value);
+      data.set('Услуга',requested===partner?'3D-ролик из готового облака заказчика':
+        requested===flyover?'Обмеры с выездом + 3D-ролик':'Лазерное сканирование');
+      data.set('Желаемый результат',requested || 'Лазерное сканирование');
+      if(!objectType.disabled && objectType.value)data.set('Тип объекта',objectType.value);
+      data.set('Комментарий',f.elements['Комментарий'].value);
+      data.set('_gotcha','');
       if(siteKey){
         loadCaptcha();
         if(widgetNeedsReset && widgetId!==null){
@@ -1387,7 +1409,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
         }
         var token=widgetId===null?'':window.grecaptcha.getResponse(widgetId);
         if(!token){
-          msg.textContent='Пройдите проверку от спама и нажмите «Отправить заявку».';
+          msg.textContent='Пройдите проверку от спама и нажмите «Заказать обратный звонок».';
           msg.className='lf-msg err';
           return;
         }
@@ -1407,22 +1429,23 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
         return;
       }
       f.reset();
-      document.getElementById('lfQuote').value='';
-      var preview=document.getElementById('lfQuotePreview');
-      preview.hidden=true;
-      preview.textContent='';
       msg.textContent='Заявка отправлена! Свяжемся с вами в день обращения.';
       msg.className='lf-msg ok';
+      syncService();
       ymGoal('lead');
+      if(requested===partner)ymGoal('video_lead');
+      if(requested===flyover)ymGoal('video_scan_lead');
     }catch(error){
       msg.textContent='Связь с сервисом прервалась. Данные сохранены в форме. Можно повторить попытку или связаться с нами напрямую.';
       msg.className='lf-msg err';
     }finally{
       btn.disabled=false;
-      btn.textContent='Отправить заявку';
+      var retry=msg.className==='lf-msg err';
+      btn.textContent=retry?'Повторить отправку':'Заказать обратный звонок';
+      if(retry)document.getElementById('lfCall').scrollIntoView({block:'nearest'});
       if(siteKey && widgetId!==null && token)window.grecaptcha.reset(widgetId);
     }
-  });}
+  });
 
   // cookie notice
   try{
@@ -1447,17 +1470,6 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       menu.open=false;
       menu.querySelector('summary').focus();
     }
-  });
-  document.querySelectorAll('#calc select').forEach(function(select){
-    var hint=document.createElement('p');
-    hint.className='calc-selected';
-    hint.id=select.id+'-selected';
-    select.insertAdjacentElement('afterend',hint);
-    var description=select.getAttribute('aria-describedby');
-    select.setAttribute('aria-describedby',(description ? description+' ' : '')+hint.id);
-    function update(){hint.textContent='Выбрано: '+select.options[select.selectedIndex].text;}
-    update();
-    select.addEventListener('change',update);
   });
 })();
 </script>

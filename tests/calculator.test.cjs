@@ -22,7 +22,7 @@ test('starting prices match each service and video orders default to the existin
   assert.doesNotMatch(partner, /20 000/);
   assert.match(home, /data-order="video">Хочу такой ролик/);
   assert.equal(home.match(/data-order="industry">Обсудить промышленный объект/g).length, 2);
-  assert.equal(home.match(/>Ролик из E57</g).length, 2);
+  assert.equal(home.match(/>Ролик по облаку точек</g).length, 2);
   assert.match(home, /id="price"[\s\S]*?Узнать стоимость[\s\S]*?tel:\+79036060054/);
 });
 

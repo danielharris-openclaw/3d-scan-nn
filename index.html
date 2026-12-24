@@ -101,21 +101,21 @@
   .scan-title a{color:#9ecaff;font-weight:600;text-underline-offset:4px;white-space:nowrap;}
   .scan-title a:hover{color:#fff;}
   .nav-links a:hover{color:white;text-decoration:underline;text-underline-offset:4px;}
-  .e57{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px 48px;margin-top:22px;padding:28px 32px;border:1px solid #3e649a;border-radius:6px;background:linear-gradient(105deg,#112139 53%,#113463ad),radial-gradient(#8cbaff66 1px,transparent 1px) 0 0/13px 13px;}
-  .e57 h3{margin:0;color:#fff;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.025em;line-height:1.2;}
-  .e57 p{max-width:690px;margin:12px 0 0;color:#cfddf0;font-size:15px;line-height:1.65;}
-  .e57-actions{display:flex;flex-direction:column;align-items:center;gap:6px;}
-  .e57-actions a{color:#c1dbff;font-size:14px;padding:9px 0;text-underline-offset:4px;}
-  .e57-actions a:first-child{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 18px;border-radius:4px;color:white;background:#0b5fff;text-decoration:none;font-weight:700;}
-  .e57-actions a:first-child:hover{background:#004ad6;}
+  .cloud-offer{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px 48px;margin-top:22px;padding:28px 32px;border:1px solid #3e649a;border-radius:6px;background:linear-gradient(105deg,#112139 53%,#113463ad),radial-gradient(#8cbaff66 1px,transparent 1px) 0 0/13px 13px;}
+  .cloud-offer h3{margin:0;color:#fff;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.025em;line-height:1.2;}
+  .cloud-offer p{max-width:690px;margin:12px 0 0;color:#cfddf0;font-size:15px;line-height:1.65;}
+  .cloud-offer-actions{display:flex;flex-direction:column;align-items:center;gap:6px;}
+  .cloud-offer-actions a{color:#c1dbff;font-size:14px;padding:9px 0;text-underline-offset:4px;}
+  .cloud-offer-actions a:first-child{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 18px;border-radius:4px;color:white;background:#0b5fff;text-decoration:none;font-weight:700;}
+  .cloud-offer-actions a:first-child:hover{background:#004ad6;}
   @media(max-width:880px){
-    .e57{grid-template-columns:1fr;gap:18px;padding:22px;}
-    .e57-actions{flex-direction:row;flex-wrap:wrap;gap:10px 22px;}
+    .cloud-offer{grid-template-columns:1fr;gap:18px;padding:22px;}
+    .cloud-offer-actions{flex-direction:row;flex-wrap:wrap;gap:10px 22px;}
   }
   @media(max-width:560px){
-    .e57 p{font-size:14px;}
-    .e57-actions{flex-direction:column;gap:6px;}
-    .e57-actions a:first-child{width:100%;padding-inline:8px;font-size:13px;gap:7px;}
+    .cloud-offer p{font-size:14px;}
+    .cloud-offer-actions{flex-direction:column;gap:6px;}
+    .cloud-offer-actions a:first-child{width:100%;padding-inline:8px;font-size:13px;gap:7px;}
   }
   .video-offer{margin-top:22px;border-radius:6px;display:flex;gap:12px 24px;flex-wrap:wrap;padding:24px;background:#142239;color:white;}
   .video-offer a{color:#a8c9ff;text-underline-offset:4px;font-weight:600;}
@@ -752,7 +752,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       <a href="#services">Услуги</a>
       <a href="#deliverables">Результат</a>
       <a href="/video/" data-goal="video_gallery">Видео</a>
-      <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик из E57</a>
+      <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик по облаку точек</a>
       <a href="#price">Стоимость</a>
       <a href="#leadform">Контакты</a>
     </nav>
@@ -762,7 +762,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
         <a href="#services">Услуги</a>
         <a href="#deliverables">Результат</a>
         <a href="/video/" data-goal="video_gallery">Видео</a>
-        <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик из E57</a>
+        <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Ролик по облаку точек</a>
         <a href="#price">Стоимость</a>
         <a href="#leadform">Контакты</a>
       </nav>
@@ -863,14 +863,14 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
       <article class="service-card"><h3>Объекты культурного наследия</h3><p>Фиксация геометрии и декора для подготовки обмерных материалов.</p><a href="?service=heritage#leadform" data-order="heritage">Обсудить объект</a></article>
       <article class="service-card"><h3>Резервуары и конструкции</h3><p>Обмеры технических объектов и подготовка геометрических данных.</p><a href="?service=tank#leadform" data-order="tank">Обсудить обмер</a></article>
     </div>
-    <section class="e57" aria-labelledby="partner-title">
+    <section class="cloud-offer" aria-labelledby="partner-title">
       <div>
         <h3 id="partner-title">Уже есть облако точек?</h3>
-        <p>Создадим 3D-ролик из вашего E57 для сайта, выставки или презентации. Если вы выполняете сканирование для заказчиков, оформим видео под вашим брендом — с вашим логотипом и контактами.</p>
+        <p>Создадим 3D-ролик по вашему облаку точек для сайта, выставки или презентации. Если вы выполняете сканирование для заказчиков, оформим видео под вашим брендом — с вашим логотипом и контактами.</p>
         <div class="start-rate">3D-ролик по готовому облаку точек&nbsp;— <strong data-price="video">от 5 000 ₽</strong></div>
       </div>
-      <div class="e57-actions">
-        <a href="?service=video#leadform" data-order="video">Обсудить ролик из E57 <span aria-hidden="true">→</span></a>
+      <div class="cloud-offer-actions">
+        <a href="?service=video#leadform" data-order="video">Обсудить ролик <span aria-hidden="true">→</span></a>
         <a href="/uslugi/video-po-oblaku-tochek/" data-goal="video_service">Как это работает</a>
       </div>
     </section>
@@ -968,7 +968,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:38px; line-height:1.1; letter-spacing:-.02em; color:#14181F; margin:16px 0 0 0; max-width:640px;">Готовые материалы под вашу задачу</h2>
 
   <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:48px;">
-    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/2c50c825-3873-48c6-ae75-a6d6d01730ee.webp" alt="Облако точек" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Облако точек</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полная цифровая копия объекта в форматах .rcp / .e57 / .pts.</p></div></div>
+    <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/2c50c825-3873-48c6-ae75-a6d6d01730ee.webp" alt="Облако точек" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Облако точек</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полная цифровая копия объекта в форматах .rcp / .pts.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#EDF1F7;"><img loading="lazy" decoding="async" src="assets/img/05dd5c34-e18d-4272-8f44-108dc970bd7a.webp" alt="Чертёж DWG / PDF" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">DWG / PDF</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Обмерные чертежи в рабочих форматах, готовые к проектированию.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#EDF1F7;"><img loading="lazy" decoding="async" src="assets/img/cases/ilyinka-drawing.png" alt="Планы, фасады, разрезы" style="width:100%; height:100%; object-fit:contain; background:white; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">Планы, фасады, разрезы</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Полный комплект обмерной документации в нужном масштабе.</p></div></div>
     <div style="border:1px solid #E6EAF1; border-radius:8px; background:#fff; overflow:hidden;"><div style="height:168px; background:#0E1219;"><img loading="lazy" decoding="async" src="assets/img/2bf2b836-2934-45d1-9e53-91709fa4cb70.webp" alt="3D-модель объекта" style="width:100%; height:100%; object-fit:cover; display:block;"></div><div style="padding:22px;"><div style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; color:#14181F;">3D-модель</div><p style="font-size:14px; line-height:1.5; color:#5A6573; margin:7px 0 0 0;">Трёхмерная модель объекта для визуализации и проектирования.</p></div></div>
@@ -1146,7 +1146,7 @@ ym(110175409,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
             <span style="font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:17px; color:#14181F; flex:1;">В каких форматах передаётся результат?</span>
             <span class="faq-sign" style="font-family:'IBM Plex Mono',monospace; font-size:18px; color:#0B5FFF; line-height:1;">+</span>
           </div>
-          <p class="faq-answer" style="display:none; font-size:14.5px; line-height:1.6; color:#5A6573; margin:14px 0 0 38px;">Облако точек (.rcp / .e57 / .pts), чертежи в DWG и PDF, планы, фасады и разрезы, 3D-модель, а также BIM / Revit по техническому заданию.</p>
+          <p class="faq-answer" style="display:none; font-size:14.5px; line-height:1.6; color:#5A6573; margin:14px 0 0 38px;">Облако точек (.rcp / .pts), чертежи в DWG и PDF, планы, фасады и разрезы, 3D-модель, а также BIM / Revit по техническому заданию.</p>
         </div>
         <div class="faq-item" style="background:#fff; border:1px solid #E6EAF1; border-radius:8px; padding:22px 24px; cursor:pointer;">
           <div style="display:flex; align-items:center; gap:16px;">
